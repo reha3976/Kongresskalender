@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-17T17:30:00+01:00",
+"stand": "2026-12-17T19:57:01+01:00",
 "events": [
 {
 "id": "arosa27",
@@ -378,13 +378,12 @@
 "c": [
 "not"
 ],
-"a": "",
-"b": "",
-"o": "",
-"v": "",
+"a": "2027-04-29",
+"b": "2027-05-01",
+"o": "Köln",
+"v": "Confex",
 "u": "https://www.dgina-kongress.de",
-"st": "o",
-"m": "Termin noch nicht veröffentlicht",
+"st": "v",
 "k": "kon"
 },
 {
@@ -1237,7 +1236,7 @@
 "a": "2027-10-16",
 "b": "2027-10-19",
 "o": "San Diego (US)",
-"v": "",
+"v": "Convocation (FACS) Sa 16.10.",
 "u": "https://www.facs.org/clincon2027/",
 "st": "b",
 "k": "kon"
@@ -1382,6 +1381,163 @@
 "u": "https://www.vlou.de/2027/03/05/neuhardenberger-gespraeche-5-6-maerz-2027-im-landgut-stober-in-plauen/",
 "st": "b",
 "k": "vlou"
+},
+{
+"id": "nass27",
+"t": "NASS 2027 Annual Meeting (North American Spine Society)",
+"s": "NASS",
+"c": [
+"ws"
+],
+"a": "2027-09-23",
+"b": "2027-09-25",
+"o": "Boston (US)",
+"v": "",
+"u": "https://www.spine.org/am",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "vbc27",
+"t": "104. Jahrestagung der Vereinigung der Bayerischen Chirurgie (VBC)",
+"s": "VBC",
+"c": [
+"ou"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.vbc-jahrestagung.de",
+"st": "o",
+"m": "Termin noch nicht veröffentlicht (meist Mitte/Ende Juli)",
+"k": "kon"
+},
+{
+"id": "bex-lawine27",
+"t": "BExMed Kurs Lawinen- und Kälteschäden",
+"s": "BExMed",
+"c": [
+"not",
+"sport"
+],
+"a": "2027-01-20",
+"b": "2027-01-24",
+"o": "",
+"v": "",
+"u": "https://www.bexmed.de/termine/kurse/#pos2",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "bex-online0310",
+"t": "BExMed Alpinmedizin goes online – Teil VIII",
+"s": "BExMed",
+"c": [
+"not",
+"sport"
+],
+"a": "2027-03-10",
+"b": "2027-03-10",
+"o": "Online",
+"v": "",
+"u": "https://www.bexmed.de/termine/kurse/#pos1",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "bex-exped27",
+"t": "BExMed Expeditionskurs – Winter",
+"s": "BExMed",
+"c": [
+"not",
+"sport"
+],
+"a": "2027-04-04",
+"b": "2027-04-11",
+"o": "",
+"v": "",
+"u": "https://www.bexmed.de/termine/kurse/#pos3",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "bex-online0609",
+"t": "BExMed Alpinmedizin goes online – Teil VIII",
+"s": "BExMed",
+"c": [
+"not",
+"sport"
+],
+"a": "2027-06-09",
+"b": "2027-06-09",
+"o": "Online",
+"v": "",
+"u": "https://www.bexmed.de/termine/kurse/#pos1",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "bex-canyon27",
+"t": "BExMed Grundkurs Canyoningrettung",
+"s": "BExMed",
+"c": [
+"not",
+"sport"
+],
+"a": "2027-06-16",
+"b": "2027-06-20",
+"o": "",
+"v": "",
+"u": "https://www.bexmed.de/termine/kurse/#pos4",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "bex-online0915",
+"t": "BExMed Alpinmedizin goes online – Teil VIII",
+"s": "BExMed",
+"c": [
+"not",
+"sport"
+],
+"a": "2027-09-15",
+"b": "2027-09-15",
+"o": "Online",
+"v": "",
+"u": "https://www.bexmed.de/termine/kurse/#pos1",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "aos-bern0604",
+"t": "AO Spine Principles Level Specimen Course – From Freehand to Robotics (EN)",
+"s": "AO Spine",
+"c": [
+"ws"
+],
+"a": "2027-06-04",
+"b": "2027-06-05",
+"o": "Bern (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/spine/education/ao-spine-course-calendars",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "aos-zh1106",
+"t": "AO Spine Advanced Seminar – Surgical Video Conference",
+"s": "AO Spine",
+"c": [
+"ws"
+],
+"a": "2027-11-06",
+"b": "2027-11-06",
+"o": "Zürich (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/spine/education/ao-spine-course-calendars",
+"st": "b",
+"k": "ao"
 }
 ]
 }
