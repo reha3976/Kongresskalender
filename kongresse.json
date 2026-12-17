@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-17T19:57:01+01:00",
+"stand": "2026-12-17T20:03:58+01:00",
 "events": [
 {
 "id": "arosa27",
@@ -1538,6 +1538,87 @@
 "u": "https://www.aofoundation.org/spine/education/ao-spine-course-calendars",
 "st": "b",
 "k": "ao"
+},
+{
+"id": "auc-tdsc0130",
+"t": "TDSC® – Terror and Disaster Surgical Care",
+"s": "AUC – Akademie der Unfallchirurgie (DGU)",
+"c": [
+"not",
+"ou"
+],
+"a": "2027-01-30",
+"b": "2027-01-31",
+"o": "Ulm",
+"v": "DRK-Landesschule Baden-Württemberg",
+"u": "https://kurse.auc-online.de/kursangebot/kurs/tdsc%C2%AE--terror-and-disaster-surgical-care-10.html",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "auc-tdsc0220",
+"t": "TDSC® – Terror and Disaster Surgical Care",
+"s": "AUC – Akademie der Unfallchirurgie (DGU)",
+"c": [
+"not",
+"ou"
+],
+"a": "2027-02-20",
+"b": "2027-02-21",
+"o": "Neuwied",
+"v": "Rheinisches Bildungszentrum, Marienhaus Kliniken",
+"u": "https://kurse.auc-online.de/kursangebot/kurs/tdsc%C2%AE--terror-and-disaster-surgical-care-10.html",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "auc-tdsc0306",
+"t": "TDSC® – Terror and Disaster Surgical Care",
+"s": "AUC – Akademie der Unfallchirurgie (DGU)",
+"c": [
+"not",
+"ou"
+],
+"a": "2027-03-06",
+"b": "2027-03-07",
+"o": "Ludwigshafen",
+"v": "BG Klinik Ludwigshafen",
+"u": "https://kurse.auc-online.de/kursangebot/kurs/tdsc%C2%AE--terror-and-disaster-surgical-care-10.html",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "auc-tdsc0522",
+"t": "TDSC® – Terror and Disaster Surgical Care",
+"s": "AUC – Akademie der Unfallchirurgie (DGU)",
+"c": [
+"not",
+"ou"
+],
+"a": "2027-05-22",
+"b": "2027-05-23",
+"o": "Hamburg",
+"v": "Prismeo LAB",
+"u": "https://kurse.auc-online.de/kursangebot/kurs/tdsc%C2%AE--terror-and-disaster-surgical-care-10.html",
+"st": "b",
+"k": "kurs"
+},
+{
+"id": "auc-notfallchir",
+"t": "DGU-Kurs „Notfallchirurg – Krisen- und Katastrophenlagen“ (neu)",
+"s": "AUC – Akademie der Unfallchirurgie (DGU)",
+"c": [
+"not",
+"ou"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.auc-online.de/notfallchirurg/",
+"st": "o",
+"m": "Neuer Kurs, Termine noch nicht veröffentlicht",
+"k": "kurs"
 }
 ]
 }
