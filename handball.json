@@ -1,0 +1,706 @@
+{
+"stand": "2026-12-17T23:00:00+01:00",
+"saison": "2026/27",
+"hbl1": {
+"name": "1. Handball-Bundesliga",
+"spieltag": 16,
+"tabelle": [
+{
+"p": 1,
+"t": "SC Magdeburg",
+"sp": 16,
+"s": 15,
+"u": 0,
+"n": 1,
+"tore": "535:447",
+"diff": 88,
+"pkt": "30:2"
+},
+{
+"p": 2,
+"t": "THW Kiel",
+"sp": 16,
+"s": 13,
+"u": 1,
+"n": 2,
+"tore": "496:430",
+"diff": 66,
+"pkt": "27:5"
+},
+{
+"p": 3,
+"t": "SG Flensburg-Handewitt",
+"sp": 16,
+"s": 13,
+"u": 1,
+"n": 2,
+"tore": "553:503",
+"diff": 50,
+"pkt": "27:5"
+},
+{
+"p": 4,
+"t": "Füchse Berlin",
+"sp": 15,
+"s": 12,
+"u": 0,
+"n": 3,
+"tore": "512:458",
+"diff": 54,
+"pkt": "24:6"
+},
+{
+"p": 5,
+"t": "VfL Gummersbach",
+"sp": 16,
+"s": 11,
+"u": 2,
+"n": 3,
+"tore": "506:464",
+"diff": 42,
+"pkt": "24:8"
+},
+{
+"p": 6,
+"t": "MT Melsungen",
+"sp": 16,
+"s": 9,
+"u": 2,
+"n": 5,
+"tore": "492:458",
+"diff": 34,
+"pkt": "20:12"
+},
+{
+"p": 7,
+"t": "TBV Lemgo Lippe",
+"sp": 16,
+"s": 9,
+"u": 1,
+"n": 6,
+"tore": "496:494",
+"diff": 2,
+"pkt": "19:13"
+},
+{
+"p": 8,
+"t": "HC Erlangen",
+"sp": 16,
+"s": 7,
+"u": 1,
+"n": 8,
+"tore": "483:504",
+"diff": -21,
+"pkt": "15:17"
+},
+{
+"p": 9,
+"t": "TVB 1898 Stuttgart",
+"sp": 16,
+"s": 6,
+"u": 2,
+"n": 8,
+"tore": "482:489",
+"diff": -7,
+"pkt": "14:18"
+},
+{
+"p": 10,
+"t": "Rhein-Neckar Löwen",
+"sp": 16,
+"s": 6,
+"u": 2,
+"n": 8,
+"tore": "471:489",
+"diff": -18,
+"pkt": "14:18"
+},
+{
+"p": 11,
+"t": "TSV Hannover-Burgdorf",
+"sp": 16,
+"s": 5,
+"u": 3,
+"n": 8,
+"tore": "468:485",
+"diff": -17,
+"pkt": "13:19"
+},
+{
+"p": 12,
+"t": "ThSV Eisenach",
+"sp": 16,
+"s": 5,
+"u": 2,
+"n": 9,
+"tore": "453:488",
+"diff": -35,
+"pkt": "12:20"
+},
+{
+"p": 13,
+"t": "Frisch Auf Göppingen",
+"sp": 16,
+"s": 5,
+"u": 0,
+"n": 11,
+"tore": "449:496",
+"diff": -47,
+"pkt": "10:22"
+},
+{
+"p": 14,
+"t": "HBW Balingen-Weilstetten",
+"sp": 15,
+"s": 4,
+"u": 1,
+"n": 10,
+"tore": "416:432",
+"diff": -16,
+"pkt": "9:21"
+},
+{
+"p": 15,
+"t": "HSG Wetzlar",
+"sp": 16,
+"s": 3,
+"u": 2,
+"n": 11,
+"tore": "473:510",
+"diff": -37,
+"pkt": "8:24"
+},
+{
+"p": 16,
+"t": "Bergischer HC",
+"sp": 16,
+"s": 4,
+"u": 0,
+"n": 12,
+"tore": "441:492",
+"diff": -51,
+"pkt": "8:24"
+},
+{
+"p": 17,
+"t": "Handball Club Hamburg",
+"sp": 16,
+"s": 3,
+"u": 1,
+"n": 12,
+"tore": "466:498",
+"diff": -32,
+"pkt": "7:25"
+},
+{
+"p": 18,
+"t": "SG BBM Bietigheim",
+"sp": 16,
+"s": 2,
+"u": 1,
+"n": 13,
+"tore": "453:508",
+"diff": -55,
+"pkt": "5:27"
+}
+],
+"quelle": "https://www.kicker.de/handball-bundesliga/tabelle",
+"ergebnisse": {
+"spieltag": 16,
+"spiele": [
+{
+"d": "2026-12-10",
+"h": "Rhein-Neckar Löwen",
+"g": "HC Erlangen",
+"e": "33:29"
+},
+{
+"d": "2026-12-10",
+"h": "Bergischer HC",
+"g": "Frisch Auf Göppingen",
+"e": "33:34"
+},
+{
+"d": "2026-12-11",
+"h": "HBW Balingen-Weilstetten",
+"g": "SG BBM Bietigheim",
+"e": "26:25"
+},
+{
+"d": "2026-12-12",
+"h": "ThSV Eisenach",
+"g": "TSV Hannover-Burgdorf",
+"e": "31:30"
+},
+{
+"d": "2026-12-13",
+"h": "HSG Wetzlar",
+"g": "SG Flensburg-Handewitt",
+"e": "33:37"
+},
+{
+"d": "2026-12-13",
+"h": "Füchse Berlin",
+"g": "Handball Club Hamburg",
+"e": "38:31"
+},
+{
+"d": "2026-12-13",
+"h": "MT Melsungen",
+"g": "TBV Lemgo Lippe",
+"e": "32:28"
+},
+{
+"d": "2026-12-13",
+"h": "VfL Gummersbach",
+"g": "TVB 1898 Stuttgart",
+"e": "31:24"
+},
+{
+"d": "2026-09-30",
+"h": "SC Magdeburg",
+"g": "THW Kiel",
+"e": "32:26"
+}
+]
+}
+},
+"hbl2": {
+"name": "2. Handball-Bundesliga",
+"spieltag": 15,
+"tabelle": [
+{
+"p": 1,
+"t": "HC Elbflorenz Dresden",
+"sp": 15,
+"s": 13,
+"u": 0,
+"n": 2,
+"tore": "532:439",
+"diff": 93,
+"pkt": "26:4"
+},
+{
+"p": 2,
+"t": "SC DHfK Leipzig",
+"sp": 15,
+"s": 12,
+"u": 1,
+"n": 2,
+"tore": "480:437",
+"diff": 43,
+"pkt": "25:5"
+},
+{
+"p": 3,
+"t": "VfL Lübeck-Schwartau",
+"sp": 15,
+"s": 11,
+"u": 1,
+"n": 3,
+"tore": "483:432",
+"diff": 51,
+"pkt": "23:7"
+},
+{
+"p": 4,
+"t": "TSV GWD Minden",
+"sp": 15,
+"s": 10,
+"u": 2,
+"n": 3,
+"tore": "473:416",
+"diff": 57,
+"pkt": "22:8"
+},
+{
+"p": 5,
+"t": "VfL Eintracht Hagen",
+"sp": 15,
+"s": 10,
+"u": 1,
+"n": 4,
+"tore": "477:424",
+"diff": 53,
+"pkt": "21:9"
+},
+{
+"p": 6,
+"t": "1. VfL Potsdam",
+"sp": 15,
+"s": 10,
+"u": 1,
+"n": 4,
+"tore": "436:418",
+"diff": 18,
+"pkt": "21:9"
+},
+{
+"p": 7,
+"t": "TSV Bayer Dormagen",
+"sp": 15,
+"s": 9,
+"u": 0,
+"n": 6,
+"tore": "460:455",
+"diff": 5,
+"pkt": "18:12"
+},
+{
+"p": 8,
+"t": "TuS N-Lübbecke",
+"sp": 15,
+"s": 7,
+"u": 3,
+"n": 5,
+"tore": "404:420",
+"diff": -16,
+"pkt": "17:13"
+},
+{
+"p": 9,
+"t": "HSG Nordhorn-Lingen",
+"sp": 15,
+"s": 6,
+"u": 2,
+"n": 7,
+"tore": "468:456",
+"diff": 12,
+"pkt": "14:16"
+},
+{
+"p": 10,
+"t": "Dessau-Roßlauer HV",
+"sp": 15,
+"s": 6,
+"u": 1,
+"n": 8,
+"tore": "474:499",
+"diff": -25,
+"pkt": "13:17"
+},
+{
+"p": 11,
+"t": "TV Hüttenberg",
+"sp": 15,
+"s": 5,
+"u": 1,
+"n": 9,
+"tore": "471:473",
+"diff": -2,
+"pkt": "11:19"
+},
+{
+"p": 12,
+"t": "TUSEM Essen",
+"sp": 15,
+"s": 5,
+"u": 1,
+"n": 9,
+"tore": "453:468",
+"diff": -15,
+"pkt": "11:19"
+},
+{
+"p": 13,
+"t": "TV Emsdetten",
+"sp": 15,
+"s": 4,
+"u": 1,
+"n": 10,
+"tore": "446:461",
+"diff": -15,
+"pkt": "9:21"
+},
+{
+"p": 14,
+"t": "TV Großwallstadt",
+"sp": 15,
+"s": 4,
+"u": 1,
+"n": 10,
+"tore": "433:463",
+"diff": -30,
+"pkt": "9:21"
+},
+{
+"p": 15,
+"t": "TuS Ferndorf",
+"sp": 15,
+"s": 4,
+"u": 0,
+"n": 11,
+"tore": "407:451",
+"diff": -44,
+"pkt": "8:22"
+},
+{
+"p": 16,
+"t": "HSC 2000 Coburg",
+"sp": 15,
+"s": 2,
+"u": 4,
+"n": 9,
+"tore": "407:464",
+"diff": -57,
+"pkt": "8:22"
+},
+{
+"p": 17,
+"t": "Die Eulen Ludwigshafen",
+"sp": 15,
+"s": 4,
+"u": 0,
+"n": 11,
+"tore": "390:448",
+"diff": -58,
+"pkt": "8:22"
+},
+{
+"p": 18,
+"t": "ASV Hamm-Westfalen",
+"sp": 15,
+"s": 3,
+"u": 0,
+"n": 12,
+"tore": "420:490",
+"diff": -70,
+"pkt": "6:24"
+}
+],
+"quelle": "https://www.kicker.de/2-handball-bundesliga/tabelle",
+"ergebnisse": {
+"spieltag": 15,
+"spiele": [
+{
+"d": "2026-12-10",
+"h": "Dessau-Roßlauer HV",
+"g": "ASV Hamm-Westfalen",
+"e": "33:28"
+},
+{
+"d": "2026-12-11",
+"h": "1. VfL Potsdam",
+"g": "TUSEM Essen",
+"e": "28:25"
+},
+{
+"d": "2026-12-11",
+"h": "HSC 2000 Coburg",
+"g": "Die Eulen Ludwigshafen",
+"e": "26:31"
+},
+{
+"d": "2026-12-11",
+"h": "TV Emsdetten",
+"g": "TuS N-Lübbecke",
+"e": "25:26"
+},
+{
+"d": "2026-12-12",
+"h": "VfL Eintracht Hagen",
+"g": "SC DHfK Leipzig",
+"e": "32:32"
+},
+{
+"d": "2026-12-12",
+"h": "VfL Lübeck-Schwartau",
+"g": "TSV GWD Minden",
+"e": "34:34"
+},
+{
+"d": "2026-12-12",
+"h": "TuS Ferndorf",
+"g": "TV Hüttenberg",
+"e": "28:31"
+},
+{
+"d": "2026-12-13",
+"h": "HSG Nordhorn-Lingen",
+"g": "TSV Bayer Dormagen",
+"e": "28:36"
+},
+{
+"d": "2026-12-13",
+"h": "TV Großwallstadt",
+"g": "HC Elbflorenz Dresden",
+"e": "27:36"
+}
+]
+},
+"naechste": {
+"spieltag": 16,
+"spiele": [
+{
+"d": "2026-12-19",
+"z": "16:00",
+"h": "SC DHfK Leipzig",
+"g": "1. VfL Potsdam"
+},
+{
+"d": "2026-12-19",
+"z": "18:00",
+"h": "TuS N-Lübbecke",
+"g": "HSG Nordhorn-Lingen"
+},
+{
+"d": "2026-12-19",
+"z": "18:00",
+"h": "TUSEM Essen",
+"g": "VfL Lübeck-Schwartau"
+},
+{
+"d": "2026-12-19",
+"z": "18:00",
+"h": "TV Hüttenberg",
+"g": "VfL Eintracht Hagen"
+},
+{
+"d": "2026-12-19",
+"z": "19:30",
+"h": "ASV Hamm-Westfalen",
+"g": "TuS Ferndorf"
+},
+{
+"d": "2026-12-19",
+"z": "19:30",
+"h": "Die Eulen Ludwigshafen",
+"g": "TV Emsdetten"
+},
+{
+"d": "2026-12-20",
+"z": "17:00",
+"h": "HSC 2000 Coburg",
+"g": "Dessau-Roßlauer HV"
+},
+{
+"d": "2026-12-20",
+"z": "17:00",
+"h": "HC Elbflorenz Dresden",
+"g": "TSV GWD Minden"
+},
+{
+"d": "2026-12-20",
+"z": "17:00",
+"h": "TSV Bayer Dormagen",
+"g": "TV Großwallstadt"
+}
+]
+}
+},
+"teams": [
+{
+"id": "fuechse",
+"name": "Füchse Berlin",
+"liga": "hbl1",
+"farbe": "#00a1e4",
+"match": "Füchse Berlin",
+"naechste": [
+{
+"d": "2026-12-19",
+"z": "20:00",
+"h": "Rhein-Neckar Löwen",
+"g": "Füchse Berlin"
+},
+{
+"d": "2026-12-22",
+"z": "20:00",
+"h": "VfL Gummersbach",
+"g": "Füchse Berlin"
+}
+],
+"hinweis": "Das Heimspiel gegen HBW Balingen-Weilstetten (6. Spieltag) wurde abgesagt und steht noch aus.",
+"berichte": [
+{
+"d": "2026-12-13",
+"h": "Füchse Berlin",
+"g": "Handball Club Hamburg",
+"e": "38:31",
+"ht": "19:11",
+"titel": "Gidsel-Gala gegen geschwächte Hamburger",
+"text": "Vor 8.630 Zuschauern in der Max-Schmeling-Halle lagen die Füchse schon zur Pause mit acht Toren vorn. Mathias Gidsel traf 16-mal, davon alle neun Würfe in der ersten Hälfte; Grøndahl kam auf sieben Tore. Hamburg reiste mit doppelt so langer Anfahrt und mehreren Kranken an, verkürzte nach der Pause etwas, kam aber nie mehr heran. Fabian Wiede stellte dabei einen Vereinsrekord auf.",
+"quelle": "handball-world.news",
+"url": "https://www.handball-world.news/spiel/berlin-gegen-hc-hamburg-2026-handball-bundesliga-5213883/bericht"
+},
+{
+"d": "2026-12-05",
+"h": "HC Erlangen",
+"g": "Füchse Berlin",
+"e": "29:41",
+"ht": "17:19",
+"titel": "Sechser-Serie nach der Pause entscheidet in Nürnberg",
+"text": "Nach engem erster Halbzeit zogen die Füchse mit sechs Toren in Folge von 21:19 auf 27:19 davon und gewannen den zweiten Durchgang 22:12. Gidsel (14), Freihöfer (8) und Langhoff (7) trafen am häufigsten. Torhüter Lasse Ludwig feierte sein 100. Erstligaspiel mit 16 Paraden.",
+"quelle": "handball-world.news",
+"url": "https://www.handball-world.news/spiel/hc-erlangen-gegen-fuechse-berlin-5213878/bericht"
+},
+{
+"d": "2026-11-30",
+"h": "Füchse Berlin",
+"g": "TSV Hannover-Burgdorf",
+"e": "35:27",
+"ht": "17:13",
+"titel": "Gidsel führt Füchse zum Heimsieg",
+"text": "Im Montagsspiel setzten sich die Füchse sicher gegen Hannover-Burgdorf durch, das nur phasenweise dagegenhalten konnte. Mathias Gidsel erzielte 14 Tore; mit dem Sieg hielt das Team von Trainer Krickau den Anschluss an das Spitzentrio.",
+"quelle": "handball-world.news",
+"url": "https://www.handball-world.news/spiel/fuechse-berlin-gegen-tsv-hannover-burgdorf-5213865/bericht"
+}
+]
+},
+{
+"id": "tvg",
+"name": "TV Großwallstadt",
+"liga": "hbl2",
+"farbe": "#1d4f9c",
+"match": "TV Großwallstadt",
+"naechste": [
+{
+"d": "2026-12-20",
+"z": "17:00",
+"h": "TSV Bayer Dormagen",
+"g": "TV Großwallstadt"
+},
+{
+"d": "2026-12-23",
+"z": "19:30",
+"h": "TV Großwallstadt",
+"g": "TuS N-Lübbecke"
+}
+],
+"berichte": [
+{
+"d": "2026-12-13",
+"h": "TV Großwallstadt",
+"g": "HC Elbflorenz Dresden",
+"e": "27:36",
+"ht": "15:13",
+"titel": "Gute erste Hälfte, dann zieht der Spitzenreiter davon",
+"text": "Vor 1.548 Zuschauern in der Untermainhalle führte der TVG zur Pause 15:13 und kurz danach sogar 16:13. Nach einem 3:0-Lauf ging Dresden in der 36. Minute erstmals in Führung; mit 17 technischen Fehlern verlor der TVG danach den Faden. Bester Werfer war Patrick Gempp (7), bei Dresden traf Timo Löser zehnmal.",
+"quelle": "tvgrosswallstadt.de / sportschau.de",
+"url": "https://www.tvgrosswallstadt.de/spielbericht2627-s15/"
+},
+{
+"d": "2026-12-06",
+"h": "TUSEM Essen",
+"g": "TV Großwallstadt",
+"e": "35:28",
+"ht": "17:12",
+"titel": "Klare Niederlage in Essen",
+"text": "Ohne Joel Zimmer und Dmytro Redkyn geriet der TVG früh mit 1:5 in Rückstand. Connar Battermann brachte das Team mit vier schnellen Toren noch einmal heran, doch Essen setzte sich bis zur Pause ab. Nach dem Seitenwechsel kam der TVG bis auf drei Tore heran (20:17), ehe Essen davonzog. Battermann (7) und Axel Skaarnæs (6) waren die besten Werfer.",
+"quelle": "tvgrosswallstadt.de",
+"url": "https://www.tvgrosswallstadt.de/spielbericht2627-s14/"
+},
+{
+"d": "2026-11-29",
+"h": "TV Großwallstadt",
+"g": "TSV GWD Minden",
+"e": "27:29",
+"ht": "15:16",
+"titel": "Bitteres Ende vor 4.012 Zuschauern in Aschaffenburg",
+"text": "Im Ausweichspiel in der LINDE MH ARENA Aschaffenburg lag der TVG früh 3:7 zurück, kämpfte sich aber heran und führte in der 44. Minute durch Axel Skaarnæs sogar 23:22. Minden antwortete mit einem 3:0-Lauf; Redkyn verkürzte 43 Sekunden vor Schluss noch auf 27:28, ehe Morten Hempel Jensen zehn Sekunden vor dem Ende entschied. Redkyn (7) und Jannek Klein (5) trafen beim TVG am häufigsten.",
+"quelle": "tvgrosswallstadt.de",
+"url": "https://www.tvgrosswallstadt.de/spielbericht2627-s13/"
+}
+]
+}
+]
+}
