@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-17T23:00:00+01:00",
+"stand": "2026-12-17T23:29:58+01:00",
 "saison": "2026/27",
 "hbl1": {
 "name": "1. Handball-Bundesliga",
@@ -261,6 +261,65 @@
 "h": "SC Magdeburg",
 "g": "THW Kiel",
 "e": "32:26"
+}
+]
+},
+"naechste": {
+"spieltag": 17,
+"spiele": [
+{
+"d": "2026-12-19",
+"z": "19:00",
+"h": "Frisch Auf Göppingen",
+"g": "HBW Balingen-Weilstetten"
+},
+{
+"d": "2026-12-19",
+"z": "19:00",
+"h": "THW Kiel",
+"g": "MT Melsungen"
+},
+{
+"d": "2026-12-19",
+"z": "20:00",
+"h": "Rhein-Neckar Löwen",
+"g": "Füchse Berlin"
+},
+{
+"d": "2026-12-19",
+"z": "20:00",
+"h": "Handball Club Hamburg",
+"g": "VfL Gummersbach"
+},
+{
+"d": "2026-12-20",
+"z": "15:00",
+"h": "SG BBM Bietigheim",
+"g": "SG Flensburg-Handewitt"
+},
+{
+"d": "2026-12-20",
+"z": "16:30",
+"h": "TVB 1898 Stuttgart",
+"g": "HC Erlangen"
+},
+{
+"d": "2026-12-20",
+"z": "16:30",
+"h": "TSV Hannover-Burgdorf",
+"g": "SC Magdeburg"
+},
+{
+"d": "2026-12-20",
+"z": "18:00",
+"h": "HSG Wetzlar",
+"g": "Bergischer HC"
+},
+{
+"d": "2026-12-20",
+"z": "18:00",
+"h": "TBV Lemgo Lippe",
+"g": "ThSV Eisenach"
 }
 ]
 }
