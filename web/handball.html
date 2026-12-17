@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handball</title><style>
+:root{color-scheme:dark;--bg:#111;--card:#1c1c1c;--fg:#e1e1e1;--sub:#9b9b9b;--line:rgba(255,255,255,.08);--hl:rgba(3,169,244,.16)}
+body.light{color-scheme:light;--bg:#fafafa;--card:#fff;--fg:#212121;--sub:#6b6b6b;--line:rgba(0,0,0,.08);--hl:rgba(3,169,244,.12)}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.4 -apple-system,Roboto,"Segoe UI",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:14px}h1{font-size:20px;margin:2px 0}.sub{color:var(--sub);font-size:12px}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px;margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.th{display:flex;align-items:center;gap:10px}.dot{width:12px;height:12px;border-radius:50%}
+.th b{font-size:16px}.badge{margin-left:auto;font-size:12px;color:var(--sub);text-align:right}
+.badge strong{display:block;font-size:18px;color:var(--fg)}
+.nx{margin:8px 0;font-size:13px}.nx div{padding:3px 0;border-bottom:1px dashed var(--line)}
+.rep{border-top:1px solid var(--line);padding:8px 0}.rep summary{cursor:pointer;list-style:none;display:flex;gap:8px;align-items:baseline}
+.rep summary::-webkit-details-marker{display:none}.res{font-weight:700;min-width:52px;padding:1px 6px;border-radius:6px;text-align:center;font-size:13px}
+.w{background:#2e7d32;color:#fff}.l{background:#c62828;color:#fff}.d{background:#757575;color:#fff}
+.rep p{margin:6px 0 2px;font-size:13px;color:var(--fg)}.rep a{color:#4fc3f7;font-size:12px}.ht{color:var(--sub);font-size:12px}
+.hint{font-size:12px;color:#f9a825;margin-top:6px}
+.tabs{display:flex;gap:6px;margin:16px 0 8px}.tab{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:16px;padding:6px 14px;font:inherit;cursor:pointer}
+.tab.on{background:#03a9f4;color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:13px}th{color:var(--sub);font-weight:500;text-align:right;padding:4px 5px;border-bottom:1px solid var(--line)}
+td{padding:5px;text-align:right;border-bottom:1px solid var(--line)}td.t,th.t{text-align:left}tr.me td{background:var(--hl);font-weight:700}
+tr.cl td:first-child{border-left:3px solid #2e7d32}tr.rl td:first-child{border-left:3px solid #c62828}
+.g{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}.g .s{font-weight:700;white-space:nowrap}.g .dt{color:var(--sub);font-size:11px;white-space:nowrap}
+.g.me{background:var(--hl);border-radius:6px;padding:5px 6px}h3{margin:4px 0 6px;font-size:14px}.ft{color:var(--sub);font-size:11.5px;margin-top:14px}
+@media(max-width:600px){.hide{display:none}}
+</style></head><body><div class="wrap">
+<h1>🤾 Handball-Bundesliga</h1><div class="sub" id="stand">lädt …</div>
+<div class="teams" id="teams"></div>
+<div class="tabs"><button class="tab on" data-l="hbl1">1. Bundesliga</button><button class="tab" data-l="hbl2">2. Bundesliga</button></div>
+<div class="grid"><div class="card"><h3 id="tt"></h3><div id="tab"></div></div><div class="card" id="side"></div></div>
+<div class="ft">Daten: kicker.de, Vereinsseiten, handball-world.news, sportschau.de · Zusammenfassungen eigene Kurzfassungen · automatische Aktualisierung zweimal täglich</div>
+</div><script>
+var URL_='https://raw.githubusercontent.com/reha3976/kongresskalender/main/handball.json';
+try{var hs=window.parent.document.querySelector('home-assistant').hass;if(hs.themes&&hs.themes.darkMode===false)document.body.classList.add('light')}catch(e){}
+var D=null,L='hbl1',WD=['So','Mo','Di','Mi','Do','Fr','Sa'];
+function dd(s){var p=s.split('-');var x=new Date(+p[0],+p[1]-1,+p[2]);return WD[x.getDay()]+', '+(+p[2])+'.'+(+p[1])+'.'}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function mine(n){return D.teams.some(function(t){return n==t.match})}
+function wl(r,team){var e=r.e.split(':');var a=+e[0],b=+e[1];var home=r.h==team;var my=home?a:b,ot=home?b:a;return my>ot?'w':(my<ot?'l':'d')}
+function teams(){var h='';D.teams.forEach(function(t){var lg=D[t.liga],row=lg.tabelle.filter(function(r){return r.t==t.match||r.t.indexOf(t.match)>=0})[0]||{};
+ h+='<div class="card"><div class="th"><span class="dot" style="background:'+t.farbe+'"></span><b>'+esc(t.name)+'</b><div class="badge"><strong>'+(row.p||'–')+'. Platz</strong>'+esc(lg.name)+' · '+(row.pkt||'')+' Pkt.</div></div>';
+ h+='<div class="nx"><div class="sub">Nächste Spiele</div>'+(t.naechste||[]).map(function(n){return '<div>'+dd(n.d)+' '+esc(n.z||'')+' · '+esc(n.h)+' – '+esc(n.g)+'</div>'}).join('')+'</div>';
+ (t.berichte||[]).forEach(function(r,i){var c=wl(r,t.match);h+='<details class="rep"'+(i==0?' open':'')+'><summary><span class="res '+c+'">'+esc(r.e)+'</span><span><b>'+esc(r.h)+' – '+esc(r.g)+'</b><br><span class="ht">'+dd(r.d)+(r.ht?' · Halbzeit '+esc(r.ht):'')+'</span></span></summary><p><b>'+esc(r.titel)+'.</b> '+esc(r.text)+'</p><a href="'+esc(r.url)+'" target="_blank">Bericht: '+esc(r.quelle)+' ↗</a></details>'});
+ if(t.hinweis)h+='<div class="hint">'+esc(t.hinweis)+'</div>';h+='</div>'});document.getElementById('teams').innerHTML=h}
+function tab(){var lg=D[L];document.getElementById('tt').textContent=lg.name+' – Tabelle nach dem '+lg.spieltag+'. Spieltag';
+ var n=lg.tabelle.length,h='<table><tr><th>#</th><th class="t">Team</th><th>Sp</th><th class="hide">S</th><th class="hide">U</th><th class="hide">N</th><th class="hide">Tore</th><th>Diff</th><th>Pkt</th></tr>';
+ lg.tabelle.forEach(function(r){var cls=(mine(r.t)?'me ':'')+(r.p<=(L=='hbl1'?2:2)?'cl':'')+(r.p>n-2?'rl':'');h+='<tr class="'+cls+'"><td>'+r.p+'</td><td class="t">'+esc(r.t)+'</td><td>'+r.sp+'</td><td class="hide">'+r.s+'</td><td class="hide">'+r.u+'</td><td class="hide">'+r.n+'</td><td class="hide">'+esc(r.tore)+'</td><td>'+(r.diff>0?'+':'')+r.diff+'</td><td><b>'+esc(r.pkt)+'</b></td></tr>'});
+ document.getElementById('tab').innerHTML=h+'</table>';
+ var s='<h3>Ergebnisse '+lg.ergebnisse.spieltag+'. Spieltag</h3>'+lg.ergebnisse.spiele.map(function(g){return '<div class="g'+(mine(g.h)||mine(g.g)?' me':'')+'"><span>'+esc(g.h)+' – '+esc(g.g)+'<br><span class="dt">'+dd(g.d)+'</span></span><span class="s">'+esc(g.e)+'</span></div>'}).join('');
+ if(lg.naechste)s+='<h3 style="margin-top:12px">'+lg.naechste.spieltag+'. Spieltag</h3>'+lg.naechste.spiele.map(function(g){return '<div class="g'+(mine(g.h)||mine(g.g)?' me':'')+'"><span>'+esc(g.h)+' – '+esc(g.g)+'</span><span class="dt">'+dd(g.d)+' '+esc(g.z||'')+'</span></div>'}).join('');
+ document.getElementById('side').innerHTML=s}
+Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){b.onclick=function(){L=b.getAttribute('data-l');Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.classList.toggle('on',x==b)});tab()}});
+function show(){document.getElementById('stand').textContent='Saison '+D.saison+' · Stand '+new Date(D.stand).toLocaleString('de-DE',{dateStyle:'medium',timeStyle:'short'});teams();tab()}
+fetch(URL_+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){D=j;try{localStorage.setItem('hb_cache',JSON.stringify(j))}catch(e){}show()}).catch(function(){try{D=JSON.parse(localStorage.getItem('hb_cache'))}catch(e){}if(D)show();else document.getElementById('stand').textContent='Daten konnten nicht geladen werden.'});
+</script></body></html>
