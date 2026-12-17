@@ -1,0 +1,1387 @@
+{
+"stand": "2026-12-17T17:30:00+01:00",
+"events": [
+{
+"id": "arosa27",
+"t": "International Winter Symposium in Intensive Care Medicine",
+"s": "Arosa 2027",
+"c": [
+"int"
+],
+"a": "2027-01-24",
+"b": "2027-01-29",
+"o": "Arosa (CH)",
+"v": "",
+"u": "https://healthmanagement.org/c/icu/event",
+"st": "v",
+"k": "kon"
+},
+{
+"id": "esicm-ici27",
+"t": "ESICM Intensive Care Innovation",
+"s": "ESICM",
+"c": [
+"int"
+],
+"a": "2027-02-04",
+"b": "2027-02-05",
+"o": "Mailand (IT)",
+"v": "Humanitas Congress Center, Rozzano",
+"u": "https://www.esicm.org/congresses-events/",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "seefeld27",
+"t": "41. Dt.-Österr.-Schweizer Kongress für Sporttraumatologie & Sportmedizin",
+"s": "Seefeld 2027",
+"c": [
+"sport",
+"ou"
+],
+"a": "2027-02-12",
+"b": "2027-02-20",
+"o": "Seefeld (AT)",
+"v": "Olympiakongresszentrum",
+"u": "https://www.seefeld-kongress.de",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "aaos27",
+"t": "AAOS Annual Meeting 2027",
+"s": "AAOS",
+"c": [
+"ou"
+],
+"a": "2027-03-03",
+"b": "2027-03-06",
+"o": "Las Vegas (US)",
+"v": "Venetian Convention & Expo Center",
+"u": "https://www.aaos.org/annual",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "isicem27",
+"t": "46. ISICEM – Intensive Care & Emergency Medicine",
+"s": "ISICEM",
+"c": [
+"int",
+"not"
+],
+"a": "2027-03-09",
+"b": "2027-03-12",
+"o": "Brüssel (BE)",
+"v": "SQUARE Brussels Meeting Centre",
+"u": "https://www.intensive.org",
+"st": "v",
+"k": "kon"
+},
+{
+"id": "eusemtrauma27",
+"t": "EUSEM Trauma 27",
+"s": "EUSEM",
+"c": [
+"not",
+"ou"
+],
+"a": "2027-03-10",
+"b": "2027-03-12",
+"o": "Bilbao (ES)",
+"v": "Bilbao Exhibition Centre",
+"u": "https://eusem.org/events/1143",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "umed-dus27",
+"t": "38. Unfallmedizinische Tagung (DGUV)",
+"s": "DGUV Düsseldorf",
+"c": [
+"ou"
+],
+"a": "2027-03-12",
+"b": "2027-03-13",
+"o": "Düsseldorf",
+"v": "Congress Center Düsseldorf (CCD)",
+"u": "https://dguv.de/landesverbaende/de/veranstaltungen/u-med/umed-duesseldorf/index.jsp",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "imast27",
+"t": "34. IMAST – International Meeting on Advanced Spine Techniques",
+"s": "SRS IMAST",
+"c": [
+"ws"
+],
+"a": "2027-04-07",
+"b": "2027-04-09",
+"o": "Kopenhagen (DK)",
+"v": "Tivoli Hotel & Congress Center",
+"u": "https://www.srs.org/Meetings-Conferences/IMAST/IMAST2027",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "dah27",
+"t": "66. DAH-Symposium (Deutschsprachige Arbeitsgemeinschaft für Handchirurgie)",
+"s": "DAH 2027",
+"c": [
+"hand"
+],
+"a": "2027-04-08",
+"b": "2027-04-10",
+"o": "Zürich (CH)",
+"v": "Kongresshaus Zürich",
+"u": "https://healthmanagement.org/c/hospital/event/66th-dah-symposium-2027",
+"st": "v",
+"k": "kon"
+},
+{
+"id": "dck27",
+"t": "144. Deutscher Chirurgie Kongress (DCK 2027)",
+"s": "DGCH",
+"c": [
+"ou"
+],
+"a": "2027-04-20",
+"b": "2027-04-23",
+"o": "München",
+"v": "ICM – Internationales Congress Center",
+"u": "https://www.dgch.de",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "vsou27",
+"t": "75. VSOU-Jahrestagung",
+"s": "Süddeutsche O&U",
+"c": [
+"ou"
+],
+"a": "2027-04-22",
+"b": "2027-04-24",
+"o": "Baden-Baden",
+"v": "Kongresshaus Baden-Baden",
+"u": "https://www.vsou.de",
+"st": "v",
+"k": "kon"
+},
+{
+"id": "ectes27",
+"t": "26. ECTES – European Congress of Trauma & Emergency Surgery",
+"s": "ESTES",
+"c": [
+"ou",
+"not"
+],
+"a": "2027-04-25",
+"b": "2027-04-27",
+"o": "Zürich (CH)",
+"v": "Kongresshaus Zürich",
+"u": "https://www.estesonline.org",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "icrs27",
+"t": "ICRS World Congress 2027 (Knorpel)",
+"s": "ICRS",
+"c": [
+"sport",
+"ou"
+],
+"a": "2027-05-01",
+"b": "2027-05-03",
+"o": "Rotterdam (NL)",
+"v": "",
+"u": "https://cartilage.org",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "efort27",
+"t": "28. EFORT Annual Congress",
+"s": "EFORT",
+"c": [
+"ou"
+],
+"a": "2027-05-19",
+"b": "2027-05-21",
+"o": "Athen (GR)",
+"v": "Megaron – Athens International Conference Centre",
+"u": "https://congress.efort.org",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "isakos27",
+"t": "16. ISAKOS Biennial Congress",
+"s": "ISAKOS",
+"c": [
+"sport",
+"ou"
+],
+"a": "2027-05-30",
+"b": "2027-06-02",
+"o": "Sydney (AU)",
+"v": "ICC Sydney",
+"u": "https://isakos.com/2027",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "fessh27",
+"t": "32. FESSH Congress",
+"s": "FESSH",
+"c": [
+"hand"
+],
+"a": "2027-06-02",
+"b": "2027-06-05",
+"o": "Prag (CZ)",
+"v": "",
+"u": "https://www.fessh.com",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "esicm-phys27",
+"t": "ESICM LIVES Physiology – Transbiology",
+"s": "ESICM",
+"c": [
+"int"
+],
+"a": "2027-06-03",
+"b": "2027-06-05",
+"o": "Athen (GR)",
+"v": "Royal Olympic Hotel",
+"u": "https://www.esicm.org/events/lives-physiology-transbiology/",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "gsc27",
+"t": "Global Spine Congress 2027 (AO Spine)",
+"s": "AO Spine",
+"c": [
+"ws"
+],
+"a": "2027-06-09",
+"b": "2027-06-12",
+"o": "Yokohama (JP)",
+"v": "",
+"u": "https://www.aofoundation.org/spine/about-aospine/global-spine-congress",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "umed-ber27",
+"t": "Unfallmedizinische Tagung (DGUV)",
+"s": "DGUV Berlin",
+"c": [
+"ou"
+],
+"a": "2027-06-17",
+"b": "2027-06-18",
+"o": "Berlin",
+"v": "",
+"u": "https://www.dguv.de/landesverbaende/de/veranstaltungen/u-med/umed-berlin-2027/index.jsp",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "aga27",
+"t": "44. AGA-Kongress (Arthroskopie und Gelenkchirurgie)",
+"s": "AGA",
+"c": [
+"sport",
+"ou"
+],
+"a": "2027-09-16",
+"b": "2027-09-18",
+"o": "Wiesbaden",
+"v": "RheinMain CongressCenter",
+"u": "https://www.aga-online.ch",
+"st": "v",
+"k": "kon"
+},
+{
+"id": "lives27",
+"t": "ESICM LIVES 2027 – 40. Jahreskongress",
+"s": "ESICM",
+"c": [
+"int"
+],
+"a": "2027-09-25",
+"b": "2027-09-29",
+"o": "Kopenhagen (DK)",
+"v": "Bella Center Copenhagen",
+"u": "https://www.esicm.org/events/40th-annual-congress-copenhagen/",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "eurospine27",
+"t": "EUROSPINE Annual Meeting 2027",
+"s": "EUROSPINE",
+"c": [
+"ws"
+],
+"a": "2027-10-06",
+"b": "2027-10-08",
+"o": "Barcelona (ES)",
+"v": "CCIB",
+"u": "https://www.eurospine.org/events/annual-meeting/2027/",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "eusem27",
+"t": "EUSEM 2027 – European Emergency Medicine Congress",
+"s": "EUSEM",
+"c": [
+"not"
+],
+"a": "2027-10-16",
+"b": "2027-10-20",
+"o": "Helsinki (FI)",
+"v": "",
+"u": "https://eusemcongress.org/",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "dkou27",
+"t": "DKOU 2027 – Deutscher Kongress für Orthopädie und Unfallchirurgie",
+"s": "DGOU/DGOOC/DGU/BVOU",
+"c": [
+"ou",
+"hand",
+"ws",
+"sport"
+],
+"a": "2027-10-19",
+"b": "2027-10-22",
+"o": "Berlin",
+"v": "CityCube Berlin, Messedamm 26",
+"u": "https://dkou.org",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "dgina27",
+"t": "22. DGINA-Jahrestagung",
+"s": "DGINA",
+"c": [
+"not"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.dgina-kongress.de",
+"st": "o",
+"m": "Termin noch nicht veröffentlicht",
+"k": "kon"
+},
+{
+"id": "gots27",
+"t": "42. GOTS-Kongress",
+"s": "GOTS",
+"c": [
+"sport"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.gots-kongress.org",
+"st": "o",
+"m": "Termin noch nicht veröffentlicht (meist Juni)",
+"k": "kon"
+},
+{
+"id": "dgh27",
+"t": "67. Jahreskongress der DGH",
+"s": "DGH",
+"c": [
+"hand"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.dgh-kongress.de",
+"st": "o",
+"m": "Termin noch nicht veröffentlicht (meist Oktober)",
+"k": "kon"
+},
+{
+"id": "divi27",
+"t": "DIVI27 – 27. Kongress Intensiv- und Notfallmedizin",
+"s": "DIVI",
+"c": [
+"int",
+"not"
+],
+"a": "",
+"b": "",
+"o": "Hamburg",
+"v": "CCH Congress Center Hamburg",
+"u": "https://kongress.divi.de",
+"st": "o",
+"m": "Anfang Dezember 2027, genauer Termin folgt",
+"k": "kon"
+},
+{
+"id": "dwg27",
+"t": "22. Deutscher Wirbelsäulenkongress (DWG)",
+"s": "DWG",
+"c": [
+"ws"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.dwg-kongress.de",
+"st": "o",
+"m": "Termin noch nicht veröffentlicht (meist Anfang Dezember)",
+"k": "kon"
+},
+{
+"id": "ao-hann0115",
+"t": "AO Trauma Seminar Niedersachsen Xtra 4 – Fehlschläge bei unfallchirurgischen Klassikern",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-01-15",
+"b": "2027-01-16",
+"o": "Hannover",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-koeln0127",
+"t": "13. AO Trauma Seminar West – Proximales Femur",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-01-27",
+"b": "2027-01-27",
+"o": "Köln",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-graz0208",
+"t": "AO Trauma Kurs – Prinzipien der operativen Zugangswege (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-02-08",
+"b": "2027-02-10",
+"o": "Graz (AT)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/austria/kurse-und-veranstaltungen",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-jena0223",
+"t": "AO Trauma Handkurs (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"hand"
+],
+"a": "2027-02-23",
+"b": "2027-02-24",
+"o": "Jena",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "aos-halle0225",
+"t": "AO Spine Advanced Level Specimen Course – Axial Skeleton Injuries (EN)",
+"s": "AO Foundation",
+"c": [
+"ws"
+],
+"a": "2027-02-25",
+"b": "2027-02-26",
+"o": "Halle",
+"v": "",
+"u": "https://www.aofoundation.org/spine",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-koeln0301",
+"t": "AO Trauma DACH Master Kurs – Schulter (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"ou",
+"sport"
+],
+"a": "2027-03-01",
+"b": "2027-03-02",
+"o": "Köln",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-mainz0305",
+"t": "AO Trauma Seminar Rhein-Main – Kontroversen, Komplikationen und Entscheidungen",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-03-05",
+"b": "2027-03-05",
+"o": "Mainz",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-dus0308",
+"t": "AO Trauma Blended Kurs I – Prinzipien der operativen Frakturbehandlung",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-03-08",
+"b": "2027-03-10",
+"o": "Düsseldorf",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-dus0311",
+"t": "AO Trauma Handgelenkkurs (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"hand"
+],
+"a": "2027-03-11",
+"b": "2027-03-12",
+"o": "Düsseldorf",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-frei0315",
+"t": "AO Trauma Blended Kurs I – Prinzipien der operativen Frakturbehandlung",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-03-15",
+"b": "2027-03-17",
+"o": "Freiburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-frei0318",
+"t": "AO Trauma Studierendenkurs – Grundlagen der operativen Frakturbehandlung",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-03-18",
+"b": "2027-03-18",
+"o": "Freiburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-old0319",
+"t": "AO Trauma Seminar Nord West – Minimal-invasive Versorgung von OSG & Fuß",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-03-19",
+"b": "2027-03-19",
+"o": "Oldenburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ulm0415",
+"t": "AO Trauma Handkurs (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"hand"
+],
+"a": "2027-04-15",
+"b": "2027-04-16",
+"o": "Ulm",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-bb0422",
+"t": "AO Trauma Intensiv-Workshop – Das 1x1 der Osteosynthese",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-04-22",
+"b": "2027-04-23",
+"o": "Baden-Baden",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-basel0429",
+"t": "AO Trauma Switzerland Annual Meeting – Complications in Fracture Management",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-04-29",
+"b": "2027-04-30",
+"o": "Basel (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/Regions/europe-and-southern-africa/ao-trauma-switzerland",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-zh0519",
+"t": "AO Trauma Young Academy Switzerland",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-05-19",
+"b": "2027-05-19",
+"o": "Zürich (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/Regions/europe-and-southern-africa/ao-trauma-switzerland",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ber0603",
+"t": "AO Trauma DACH Kurs – Thorax (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"ou",
+"not"
+],
+"a": "2027-06-03",
+"b": "2027-06-04",
+"o": "Berlin",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ros0607",
+"t": "AO Trauma Kurs – Grundlagen der Becken- und Acetabulumchirurgie (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-06-07",
+"b": "2027-06-09",
+"o": "Rostock",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ibk0610",
+"t": "AO Trauma DACH Master Kurs – Ellbogen (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"ou",
+"hand"
+],
+"a": "2027-06-10",
+"b": "2027-06-11",
+"o": "Innsbruck (AT)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/austria/kurse-und-veranstaltungen",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-muc0615",
+"t": "AO Trauma Blended Kurs I – Prinzipien der operativen Frakturbehandlung",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-06-15",
+"b": "2027-06-17",
+"o": "München",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ber0621",
+"t": "AO Trauma Blended Kurs II – Fortgeschrittene Prinzipien",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-06-21",
+"b": "2027-06-22",
+"o": "Berlin",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-aug0624",
+"t": "AO Trauma Seminar Bayern – Knie Reloaded",
+"s": "AO Foundation",
+"c": [
+"ou",
+"sport"
+],
+"a": "2027-06-24",
+"b": "2027-06-24",
+"o": "Augsburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-frei0702",
+"t": "AO Trauma Seminar Süd – Beckenfraktur / Update Schulterchirurgie",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-07-02",
+"b": "2027-07-02",
+"o": "Freiburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-hh0819",
+"t": "AO Trauma Kurs – Frakturen rund ums Knie (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"ou",
+"sport"
+],
+"a": "2027-08-19",
+"b": "2027-08-20",
+"o": "Hamburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-halle0830",
+"t": "AO Trauma Blended Kurs I – Prinzipien der operativen Frakturbehandlung",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-08-30",
+"b": "2027-09-01",
+"o": "Halle",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-graz0906",
+"t": "AO Trauma Course – Principles of Surgical Approaches (Specimens, EN)",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-06",
+"b": "2027-09-08",
+"o": "Graz (AT)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/austria/kurse-und-veranstaltungen",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-graz0908",
+"t": "AO Trauma Masters Course – Pelvic and Acetabular Fractures (Specimens, EN)",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-08",
+"b": "2027-09-10",
+"o": "Graz (AT)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/austria/kurse-und-veranstaltungen",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-frei0913",
+"t": "AO Trauma Blended Kurs II – Fortgeschrittene Prinzipien",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-13",
+"b": "2027-09-14",
+"o": "Freiburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ms0920",
+"t": "AO Trauma Blended Kurs I – Prinzipien der operativen Frakturbehandlung",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-20",
+"b": "2027-09-22",
+"o": "Münster",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-bern0922",
+"t": "AO Trauma Young Academy Switzerland",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-22",
+"b": "2027-09-22",
+"o": "Bern (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/Regions/europe-and-southern-africa/ao-trauma-switzerland",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-erl0923",
+"t": "AO Trauma Hands-on Intraoperative Imaging (Präparate, opt. DVT-Zertifikat)",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-23",
+"b": "2027-09-23",
+"o": "Erlangen",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-zh0923",
+"t": "AO Trauma DACH Master Seminar",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-23",
+"b": "2027-09-24",
+"o": "Zürich (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/Regions/europe-and-southern-africa/ao-trauma-switzerland",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-hh0923",
+"t": "AO Trauma Kurs – Grundlagen der Kindertraumatologie",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-09-23",
+"b": "2027-09-25",
+"o": "Hamburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ka1007",
+"t": "AO Trauma Masterkurs – Alterstraumatologie",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-10-07",
+"b": "2027-10-08",
+"o": "Karlsruhe",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-dkou1019",
+"t": "AO Trauma Kompaktkurs @ DKOU 2027",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-10-19",
+"b": "2027-10-22",
+"o": "Berlin",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-ber1028",
+"t": "AO Trauma Handkurs (Präparatekurs)",
+"s": "AO Foundation",
+"c": [
+"hand"
+],
+"a": "2027-10-28",
+"b": "2027-10-29",
+"o": "Berlin",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-lei1105",
+"t": "AO Trauma Seminar Ost (Thema folgt)",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-11-05",
+"b": "2027-11-05",
+"o": "Leipzig",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-hh1119",
+"t": "AO Trauma Seminar Nord",
+"s": "AO Foundation",
+"c": [
+"ou"
+],
+"a": "2027-11-19",
+"b": "2027-11-19",
+"o": "Hamburg",
+"v": "",
+"u": "https://www.aofoundation.org/trauma/deutschland/courses-events",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "ao-davos27",
+"t": "AO Davos Courses 2027 (Trauma, Spine, Recon, Sports)",
+"s": "AO Foundation",
+"c": [
+"ou",
+"ws",
+"sport"
+],
+"a": "2027-11-29",
+"b": "2027-12-11",
+"o": "Davos (CH)",
+"v": "",
+"u": "https://www.aofoundation.org/aodavoscourses",
+"st": "b",
+"k": "ao"
+},
+{
+"id": "otc-wien0128",
+"t": "Challenges in der Alterstraumatologie goes Vienna",
+"s": "OTC Germany",
+"c": [
+"ou"
+],
+"a": "2027-01-28",
+"b": "2027-01-29",
+"o": "Wien (AT)",
+"v": "AKH Wien",
+"u": "https://otc-akademie.de/veranstaltungen/challenges-in-der-alterstraumatologie-goes-vienna-2027",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-koeln0218",
+"t": "OTC Operationskurs – Komplexe Ellenbogenchirurgie (ausgebucht)",
+"s": "OTC Germany",
+"c": [
+"ou",
+"sport"
+],
+"a": "2027-02-18",
+"b": "2027-02-19",
+"o": "Köln",
+"v": "Universität zu Köln",
+"u": "https://otc-akademie.de/veranstaltungen/operationskurs-der-otc-germany-komplexe-ellenbogenchirurgie-18-19022027",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-lei0301",
+"t": "43. Arthroskopie-Kurs mit Live-OP – Schultergelenk",
+"s": "OTC Germany",
+"c": [
+"sport",
+"ou"
+],
+"a": "2027-03-01",
+"b": "2027-03-02",
+"o": "Leipzig",
+"v": "St. Elisabeth-Krankenhaus",
+"u": "https://otc-akademie.de/veranstaltungen/43-arthroskopie-kurs-mit-live-op-und-workshop-schultergelenk",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-sbg0304",
+"t": "3rd Salzburg Pelvic Course",
+"s": "OTC Germany",
+"c": [
+"ou"
+],
+"a": "2027-03-04",
+"b": "2027-03-05",
+"o": "Salzburg (AT)",
+"v": "Paracelsus Med. Privatuniversität",
+"u": "https://otc-akademie.de/veranstaltungen/3rd-salzburg-pelvic-course",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-gi0310",
+"t": "57. Handchirurgischer Operationskurs mit Arthroskopie-Workshop",
+"s": "OTC Germany",
+"c": [
+"hand"
+],
+"a": "2027-03-10",
+"b": "2027-03-12",
+"o": "Gießen",
+"v": "Anatomie JLU Gießen",
+"u": "https://otc-akademie.de/veranstaltungen/57-handchirurgischer-operationskurs-mit-arthroskopie-workshop",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-alp0510",
+"t": "Traumakurs Alpbach 2027",
+"s": "OTC Germany",
+"c": [
+"ou"
+],
+"a": "2027-05-10",
+"b": "2027-05-14",
+"o": "Alpbach (AT)",
+"v": "Congress Centrum Alpbach",
+"u": "https://otc-akademie.de/veranstaltungen/traumakurs-alpbach-2027",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-ber0927",
+"t": "OTC Ortho Trauma Complete – Intensiv-Komplettkurs (Basic/Facharzt/Pro)",
+"s": "OTC Germany",
+"c": [
+"ou"
+],
+"a": "2027-09-27",
+"b": "2027-10-01",
+"o": "Berlin",
+"v": "Amplifier Berlin",
+"u": "https://otc-akademie.de/veranstaltungen/otc-ortho-trauma-complete-intensiv-komplettkurs-basic-facharzt-pro27",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-gi0929",
+"t": "58. Handchirurgischer Operationskurs – die traumatisierte Hand",
+"s": "OTC Germany",
+"c": [
+"hand"
+],
+"a": "2027-09-29",
+"b": "2027-10-01",
+"o": "Gießen",
+"v": "Anatomie JLU Gießen",
+"u": "https://otc-akademie.de/veranstaltungen/58-handchirurgischer-operationskurs-mit-arthroskopie-workshop-die-traumatisierte-hand",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-ber1001",
+"t": "BG-Gutachtenseminar – Begutachtung von Arbeitsunfällen",
+"s": "OTC Germany",
+"c": [
+"ou"
+],
+"a": "2027-10-01",
+"b": "2027-10-01",
+"o": "Berlin",
+"v": "Amplifier Berlin",
+"u": "https://otc-akademie.de/veranstaltungen/bg-gutachtenseminar-begutachtung-von-arbeitsunfallen_27",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-goe1005",
+"t": "SPINE³ – Access to interbody spine",
+"s": "OTC Germany",
+"c": [
+"ws"
+],
+"a": "2027-10-05",
+"b": "2027-10-06",
+"o": "Göttingen",
+"v": "Zentrum für Anatomie",
+"u": "https://otc-akademie.de/veranstaltungen/spine3-access-to-interbodyspine-gottingen",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-goe1007",
+"t": "11. Göttinger Beckenkurs",
+"s": "OTC Germany",
+"c": [
+"ou"
+],
+"a": "2027-10-07",
+"b": "2027-10-08",
+"o": "Göttingen",
+"v": "Zentrum für Anatomie",
+"u": "https://otc-akademie.de/veranstaltungen/11-gottinger-beckenkurs-2027",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "otc-mh1111",
+"t": "SPINE³ – Cervical Spine and pedicle screw placement",
+"s": "OTC Germany",
+"c": [
+"ws"
+],
+"a": "2027-11-11",
+"b": "2027-11-12",
+"o": "Mülheim a. d. Ruhr",
+"v": "European Anatomy Campus",
+"u": "https://otc-akademie.de/veranstaltungen/operationskurs-wirbelsaulenchirurgie-hands-on-workshop-am-anatomischen-praparat-2027",
+"st": "b",
+"k": "otc"
+},
+{
+"id": "acs-cc27",
+"t": "ACS Clinical Congress 2027 (American College of Surgeons)",
+"s": "ACS",
+"c": [
+"ou",
+"not"
+],
+"a": "2027-10-16",
+"b": "2027-10-19",
+"o": "San Diego (US)",
+"v": "",
+"u": "https://www.facs.org/clincon2027/",
+"st": "b",
+"k": "kon"
+},
+{
+"id": "uems-autumn27",
+"t": "UEMS Autumn Council Meeting 2027",
+"s": "UEMS",
+"c": [
+"ou"
+],
+"a": "2027-10-22",
+"b": "2027-10-23",
+"o": "Lissabon (PT)",
+"v": "",
+"u": "https://www.uems.eu",
+"st": "b",
+"k": "uems"
+},
+{
+"id": "uems-spring27",
+"t": "UEMS Spring Council Meeting 2027",
+"s": "UEMS",
+"c": [
+"ou"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://www.uems.eu",
+"st": "o",
+"m": "Termin noch nicht veröffentlicht (meist Ende April)",
+"k": "uems"
+},
+{
+"id": "ebsq-es27",
+"t": "EBSQ Emergency Surgery – Part 1 (MCQ) & Part 2 (OSCE), online",
+"s": "UEMS Section of Surgery",
+"c": [
+"not",
+"ou"
+],
+"a": "2027-01-23",
+"b": "2027-01-24",
+"o": "Online",
+"v": "",
+"u": "https://uemssurg.org/surgicalspecialties/emergency-surgery/ebsq-examinations/",
+"st": "b",
+"k": "uems"
+},
+{
+"id": "ebsq-trauma27",
+"t": "EBSQ Trauma Surgery 2027 (Part 1 online, Part 2 Berlin)",
+"s": "UEMS Section of Surgery",
+"c": [
+"ou"
+],
+"a": "",
+"b": "",
+"o": "",
+"v": "",
+"u": "https://uemssurg.org/surgicalspecialties/trauma-surgery/ebsq-examinations/",
+"st": "o",
+"m": "Termine 2027 noch nicht veröffentlicht (2026: Part 1 Ende Juni online, Part 2 Oktober Berlin)",
+"k": "uems"
+},
+{
+"id": "vlou-ws27",
+"t": "26. VLOU-Workshop",
+"s": "VLOU",
+"c": [
+"ou"
+],
+"a": "2027-01-15",
+"b": "2027-01-16",
+"o": "Köln",
+"v": "",
+"u": "https://www.vlou.de/2027/01/15/vlou-workshop-2027-in-koeln-termin-15-16-januar-2027/",
+"st": "b",
+"k": "vlou"
+},
+{
+"id": "vlou-sono0122",
+"t": "Sonographiekurs Bewegungsorgane (DEGUM) – Grundkurs",
+"s": "VLOU",
+"c": [
+"ou",
+"sport"
+],
+"a": "2027-01-22",
+"b": "2027-01-24",
+"o": "Oberammergau",
+"v": "",
+"u": "https://www.vlou.de/2027/01/22/sonographiekurse-ommerammergau-2027/",
+"st": "b",
+"k": "vlou"
+},
+{
+"id": "vlou-sono0219",
+"t": "Sonographiekurs Bewegungsorgane (DEGUM) – Grundkurs",
+"s": "VLOU",
+"c": [
+"ou",
+"sport"
+],
+"a": "2027-02-19",
+"b": "2027-02-21",
+"o": "Oberammergau",
+"v": "",
+"u": "https://www.vlou.de/2027/02/19/sonographiekurse-oberammergau-2027/",
+"st": "b",
+"k": "vlou"
+},
+{
+"id": "vlou-minden27",
+"t": "Sporttrauma Minden 2027 (Save the Date)",
+"s": "VLOU",
+"c": [
+"sport",
+"ou"
+],
+"a": "2027-02-27",
+"b": "2027-02-27",
+"o": "Minden",
+"v": "",
+"u": "https://www.vlou.de/2027/02/27/sporttrauma-minden-2027-save-the-date/",
+"st": "v",
+"k": "vlou"
+},
+{
+"id": "vlou-neuh27",
+"t": "Neuhardenberger Gespräche",
+"s": "VLOU",
+"c": [
+"ou"
+],
+"a": "2027-03-05",
+"b": "2027-03-06",
+"o": "Plauen",
+"v": "Landgut Stober",
+"u": "https://www.vlou.de/2027/03/05/neuhardenberger-gespraeche-5-6-maerz-2027-im-landgut-stober-in-plauen/",
+"st": "b",
+"k": "vlou"
+}
+]
+}
