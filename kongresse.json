@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-17T20:03:58+01:00",
+"stand": "2026-12-18T05:53:40+01:00",
 "events": [
 {
 "id": "arosa27",
@@ -409,13 +409,13 @@
 "c": [
 "hand"
 ],
-"a": "",
-"b": "",
-"o": "",
-"v": "",
+"a": "2027-10-07",
+"b": "2027-10-09",
+"o": "Friedrichshafen",
+"v": "Graf-Zeppelin-Haus",
 "u": "https://www.dgh-kongress.de",
-"st": "o",
-"m": "Termin noch nicht veröffentlicht (meist Oktober)",
+"st": "v",
+"m": "Save the Date laut DGH-Newsletter 2026",
 "k": "kon"
 },
 {
