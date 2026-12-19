@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-17T23:29:58+01:00",
+"stand": "2026-12-19T23:30:39+01:00",
 "saison": "2026/27",
 "hbl1": {
 "name": "1. Handball-Bundesliga",
@@ -656,12 +656,6 @@
 "match": "Füchse Berlin",
 "naechste": [
 {
-"d": "2026-12-19",
-"z": "20:00",
-"h": "Rhein-Neckar Löwen",
-"g": "Füchse Berlin"
-},
-{
 "d": "2026-12-22",
 "z": "20:00",
 "h": "VfL Gummersbach",
@@ -670,6 +664,17 @@
 ],
 "hinweis": "Das Heimspiel gegen HBW Balingen-Weilstetten (6. Spieltag) wurde abgesagt und steht noch aus.",
 "berichte": [
+{
+"d": "2026-12-19",
+"h": "Rhein-Neckar Löwen",
+"g": "Füchse Berlin",
+"e": "32:42",
+"ht": "16:22",
+"titel": "Zehn-Tore-Sieg in der ausverkauften SAP Arena",
+"text": "Vor 13.200 Zuschauern in Mannheim blieb die Partie nur in der Anfangsphase eng; Ballverluste der Löwen um die Mitte der ersten Hälfte nutzten die Füchse zu einer Sechs-Tore-Pausenführung. Nach dem Seitenwechsel hielten die Berliner das Tempo hoch, während die Gastgeber früh auf den am Rücken verletzten Thrastarson verzichten mussten. Mathias Gidsel (11) und Matthes Langhoff (10) trafen für die Füchse am häufigsten, bei den Löwen kam Jannik Kohlbacher auf zehn Tore ohne Fehlwurf.",
+"quelle": "rhein-neckar-loewen.de",
+"url": "https://www.rhein-neckar-loewen.de/loewen-muessen-sich-fuechsen-geschlagen-geben-977669"
+},
 {
 "d": "2026-12-13",
 "h": "Füchse Berlin",
@@ -691,17 +696,6 @@
 "text": "Nach engem erster Halbzeit zogen die Füchse mit sechs Toren in Folge von 21:19 auf 27:19 davon und gewannen den zweiten Durchgang 22:12. Gidsel (14), Freihöfer (8) und Langhoff (7) trafen am häufigsten. Torhüter Lasse Ludwig feierte sein 100. Erstligaspiel mit 16 Paraden.",
 "quelle": "handball-world.news",
 "url": "https://www.handball-world.news/spiel/hc-erlangen-gegen-fuechse-berlin-5213878/bericht"
-},
-{
-"d": "2026-11-30",
-"h": "Füchse Berlin",
-"g": "TSV Hannover-Burgdorf",
-"e": "35:27",
-"ht": "17:13",
-"titel": "Gidsel führt Füchse zum Heimsieg",
-"text": "Im Montagsspiel setzten sich die Füchse sicher gegen Hannover-Burgdorf durch, das nur phasenweise dagegenhalten konnte. Mathias Gidsel erzielte 14 Tore; mit dem Sieg hielt das Team von Trainer Krickau den Anschluss an das Spitzentrio.",
-"quelle": "handball-world.news",
-"url": "https://www.handball-world.news/spiel/fuechse-berlin-gegen-tsv-hannover-burgdorf-5213865/bericht"
 }
 ]
 },
