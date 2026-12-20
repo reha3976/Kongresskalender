@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-18T05:53:40+01:00",
+"stand": "2026-12-20T05:52:22+01:00",
 "events": [
 {
 "id": "arosa27",
@@ -393,13 +393,12 @@
 "c": [
 "sport"
 ],
-"a": "",
-"b": "",
-"o": "",
-"v": "",
+"a": "2027-06-24",
+"b": "2027-06-25",
+"o": "Freiburg",
+"v": "Konzerthaus Freiburg – „CONNECT – Sport verbindet“",
 "u": "https://www.gots-kongress.org",
-"st": "o",
-"m": "Termin noch nicht veröffentlicht (meist Juni)",
+"st": "b",
 "k": "kon"
 },
 {
