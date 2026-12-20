@@ -1,20 +1,20 @@
 {
-"stand": "2026-12-20T07:30:51+01:00",
+"stand": "2026-12-20T23:32:31+01:00",
 "saison": "2026/27",
 "hbl1": {
 "name": "1. Handball-Bundesliga",
-"spieltag": 16,
+"spieltag": 17,
 "tabelle": [
 {
 "p": 1,
 "t": "SC Magdeburg",
-"sp": 16,
-"s": 15,
+"sp": 17,
+"s": 16,
 "u": 0,
 "n": 1,
-"tore": "535:447",
-"diff": 88,
-"pkt": "30:2"
+"tore": "571:481",
+"diff": 90,
+"pkt": "32:2"
 },
 {
 "p": 2,
@@ -30,13 +30,13 @@
 {
 "p": 3,
 "t": "SG Flensburg-Handewitt",
-"sp": 16,
-"s": 13,
+"sp": 17,
+"s": 14,
 "u": 1,
 "n": 2,
-"tore": "553:503",
-"diff": 50,
-"pkt": "27:5"
+"tore": "599:532",
+"diff": 67,
+"pkt": "29:5"
 },
 {
 "p": 4,
@@ -74,35 +74,35 @@
 {
 "p": 7,
 "t": "TBV Lemgo Lippe",
-"sp": 16,
+"sp": 17,
 "s": 9,
 "u": 1,
-"n": 6,
-"tore": "496:494",
-"diff": 2,
-"pkt": "19:13"
+"n": 7,
+"tore": "528:533",
+"diff": -5,
+"pkt": "19:15"
 },
 {
 "p": 8,
-"t": "HC Erlangen",
-"sp": 16,
+"t": "TVB 1898 Stuttgart",
+"sp": 17,
 "s": 7,
-"u": 1,
+"u": 2,
 "n": 8,
-"tore": "483:504",
-"diff": -21,
-"pkt": "15:17"
+"tore": "510:513",
+"diff": -3,
+"pkt": "16:18"
 },
 {
 "p": 9,
-"t": "TVB 1898 Stuttgart",
-"sp": 16,
-"s": 6,
-"u": 2,
-"n": 8,
-"tore": "482:489",
-"diff": -7,
-"pkt": "14:18"
+"t": "HC Erlangen",
+"sp": 17,
+"s": 7,
+"u": 1,
+"n": 9,
+"tore": "507:532",
+"diff": -25,
+"pkt": "15:19"
 },
 {
 "p": 10,
@@ -117,25 +117,25 @@
 },
 {
 "p": 11,
-"t": "TSV Hannover-Burgdorf",
-"sp": 16,
-"s": 5,
-"u": 3,
-"n": 8,
-"tore": "468:485",
-"diff": -17,
-"pkt": "13:19"
+"t": "ThSV Eisenach",
+"sp": 17,
+"s": 6,
+"u": 2,
+"n": 9,
+"tore": "492:520",
+"diff": -28,
+"pkt": "14:20"
 },
 {
 "p": 12,
-"t": "ThSV Eisenach",
-"sp": 16,
+"t": "TSV Hannover-Burgdorf",
+"sp": 17,
 "s": 5,
-"u": 2,
+"u": 3,
 "n": 9,
-"tore": "453:488",
-"diff": -35,
-"pkt": "12:20"
+"tore": "502:521",
+"diff": -19,
+"pkt": "13:21"
 },
 {
 "p": 13,
@@ -150,6 +150,17 @@
 },
 {
 "p": 14,
+"t": "HSG Wetzlar",
+"sp": 17,
+"s": 4,
+"u": 2,
+"n": 11,
+"tore": "508:543",
+"diff": -35,
+"pkt": "10:24"
+},
+{
+"p": 15,
 "t": "HBW Balingen-Weilstetten",
 "sp": 16,
 "s": 4,
@@ -160,26 +171,15 @@
 "pkt": "9:23"
 },
 {
-"p": 15,
-"t": "HSG Wetzlar",
-"sp": 16,
-"s": 3,
-"u": 2,
-"n": 11,
-"tore": "473:510",
-"diff": -37,
-"pkt": "8:24"
-},
-{
 "p": 16,
 "t": "Bergischer HC",
-"sp": 16,
+"sp": 17,
 "s": 4,
 "u": 0,
-"n": 12,
-"tore": "441:492",
-"diff": -51,
-"pkt": "8:24"
+"n": 13,
+"tore": "474:527",
+"diff": -53,
+"pkt": "8:26"
 },
 {
 "p": 17,
@@ -195,141 +195,152 @@
 {
 "p": 18,
 "t": "SG BBM Bietigheim",
-"sp": 16,
+"sp": 17,
 "s": 2,
 "u": 1,
-"n": 13,
-"tore": "453:508",
-"diff": -55,
-"pkt": "5:27"
+"n": 14,
+"tore": "482:554",
+"diff": -72,
+"pkt": "5:29"
 }
 ],
 "quelle": "https://www.kicker.de/handball-bundesliga/tabelle",
 "ergebnisse": {
-"spieltag": 16,
-"spiele": [
-{
-"d": "2026-12-10",
-"h": "Rhein-Neckar Löwen",
-"g": "HC Erlangen",
-"e": "33:29"
-},
-{
-"d": "2026-12-10",
-"h": "Bergischer HC",
-"g": "Frisch Auf Göppingen",
-"e": "33:34"
-},
-{
-"d": "2026-12-11",
-"h": "HBW Balingen-Weilstetten",
-"g": "SG BBM Bietigheim",
-"e": "26:25"
-},
-{
-"d": "2026-12-12",
-"h": "ThSV Eisenach",
-"g": "TSV Hannover-Burgdorf",
-"e": "31:30"
-},
-{
-"d": "2026-12-13",
-"h": "HSG Wetzlar",
-"g": "SG Flensburg-Handewitt",
-"e": "33:37"
-},
-{
-"d": "2026-12-13",
-"h": "Füchse Berlin",
-"g": "Handball Club Hamburg",
-"e": "38:31"
-},
-{
-"d": "2026-12-13",
-"h": "MT Melsungen",
-"g": "TBV Lemgo Lippe",
-"e": "32:28"
-},
-{
-"d": "2026-12-13",
-"h": "VfL Gummersbach",
-"g": "TVB 1898 Stuttgart",
-"e": "31:24"
-},
-{
-"d": "2026-09-30",
-"h": "SC Magdeburg",
-"g": "THW Kiel",
-"e": "32:26"
-}
-]
-},
-"naechste": {
 "spieltag": 17,
 "spiele": [
 {
 "d": "2026-12-19",
-"z": "19:00",
 "h": "Frisch Auf Göppingen",
-"g": "HBW Balingen-Weilstetten"
+"g": "HBW Balingen-Weilstetten",
+"e": "32:27"
 },
 {
 "d": "2026-12-19",
-"z": "19:00",
 "h": "THW Kiel",
-"g": "MT Melsungen"
+"g": "MT Melsungen",
+"e": "32:29"
 },
 {
 "d": "2026-12-19",
-"z": "20:00",
 "h": "Rhein-Neckar Löwen",
-"g": "Füchse Berlin"
+"g": "Füchse Berlin",
+"e": "32:42"
 },
 {
 "d": "2026-12-19",
-"z": "20:00",
 "h": "Handball Club Hamburg",
-"g": "VfL Gummersbach"
+"g": "VfL Gummersbach",
+"e": "27:33"
 },
 {
 "d": "2026-12-20",
-"z": "15:00",
 "h": "SG BBM Bietigheim",
-"g": "SG Flensburg-Handewitt"
+"g": "SG Flensburg-Handewitt",
+"e": "29:46"
 },
 {
 "d": "2026-12-20",
-"z": "16:30",
 "h": "TVB 1898 Stuttgart",
-"g": "HC Erlangen"
+"g": "HC Erlangen",
+"e": "28:24"
 },
 {
 "d": "2026-12-20",
-"z": "16:30",
 "h": "TSV Hannover-Burgdorf",
+"g": "SC Magdeburg",
+"e": "34:36"
+},
+{
+"d": "2026-12-20",
+"h": "HSG Wetzlar",
+"g": "Bergischer HC",
+"e": "35:33"
+},
+{
+"d": "2026-12-20",
+"h": "TBV Lemgo Lippe",
+"g": "ThSV Eisenach",
+"e": "32:39"
+}
+]
+},
+"naechste": {
+"spieltag": 18,
+"spiele": [
+{
+"d": "2026-12-22",
+"z": "19:00",
+"h": "HC Erlangen",
 "g": "SC Magdeburg"
 },
 {
-"d": "2026-12-20",
-"z": "18:00",
-"h": "HSG Wetzlar",
+"d": "2026-12-22",
+"z": "19:00",
+"h": "ThSV Eisenach",
+"g": "HSG Wetzlar"
+},
+{
+"d": "2026-12-22",
+"z": "19:00",
+"h": "Handball Club Hamburg",
+"g": "TSV Hannover-Burgdorf"
+},
+{
+"d": "2026-12-22",
+"z": "20:00",
+"h": "THW Kiel",
+"g": "Frisch Auf Göppingen"
+},
+{
+"d": "2026-12-22",
+"z": "20:00",
+"h": "VfL Gummersbach",
+"g": "Füchse Berlin"
+},
+{
+"d": "2026-12-23",
+"z": "19:00",
+"h": "TBV Lemgo Lippe",
+"g": "SG BBM Bietigheim"
+},
+{
+"d": "2026-12-23",
+"z": "19:00",
+"h": "SG Flensburg-Handewitt",
 "g": "Bergischer HC"
 },
 {
-"d": "2026-12-20",
-"z": "18:00",
-"h": "TBV Lemgo Lippe",
-"g": "ThSV Eisenach"
+"d": "2026-12-23",
+"z": "20:00",
+"h": "MT Melsungen",
+"g": "Rhein-Neckar Löwen"
+},
+{
+"d": "2026-12-23",
+"z": "20:00",
+"h": "TVB 1898 Stuttgart",
+"g": "HBW Balingen-Weilstetten"
 }
 ]
 }
 },
 "hbl2": {
 "name": "2. Handball-Bundesliga",
-"spieltag": 15,
+"spieltag": 16,
 "tabelle": [
 {
 "p": 1,
+"t": "HC Elbflorenz Dresden",
+"sp": 16,
+"s": 14,
+"u": 0,
+"n": 2,
+"tore": "561:465",
+"diff": 96,
+"pkt": "28:4"
+},
+{
+"p": 2,
 "t": "SC DHfK Leipzig",
 "sp": 16,
 "s": 13,
@@ -340,29 +351,7 @@
 "pkt": "27:5"
 },
 {
-"p": 2,
-"t": "HC Elbflorenz Dresden",
-"sp": 15,
-"s": 13,
-"u": 0,
-"n": 2,
-"tore": "532:439",
-"diff": 93,
-"pkt": "26:4"
-},
-{
 "p": 3,
-"t": "VfL Eintracht Hagen",
-"sp": 16,
-"s": 11,
-"u": 1,
-"n": 4,
-"tore": "506:452",
-"diff": 54,
-"pkt": "23:9"
-},
-{
-"p": 4,
 "t": "VfL Lübeck-Schwartau",
 "sp": 16,
 "s": 11,
@@ -373,15 +362,26 @@
 "pkt": "23:9"
 },
 {
+"p": 4,
+"t": "VfL Eintracht Hagen",
+"sp": 16,
+"s": 11,
+"u": 1,
+"n": 4,
+"tore": "506:452",
+"diff": 54,
+"pkt": "23:9"
+},
+{
 "p": 5,
 "t": "TSV GWD Minden",
-"sp": 15,
+"sp": 16,
 "s": 10,
 "u": 2,
-"n": 3,
-"tore": "473:416",
-"diff": 57,
-"pkt": "22:8"
+"n": 4,
+"tore": "499:445",
+"diff": 54,
+"pkt": "22:10"
 },
 {
 "p": 6,
@@ -408,13 +408,13 @@
 {
 "p": 8,
 "t": "TSV Bayer Dormagen",
-"sp": 15,
+"sp": 16,
 "s": 9,
-"u": 0,
+"u": 1,
 "n": 6,
-"tore": "460:455",
+"tore": "489:484",
 "diff": 5,
-"pkt": "18:12"
+"pkt": "19:13"
 },
 {
 "p": 9,
@@ -430,13 +430,13 @@
 {
 "p": 10,
 "t": "Dessau-Roßlauer HV",
-"sp": 15,
+"sp": 16,
 "s": 6,
 "u": 1,
-"n": 8,
-"tore": "474:499",
-"diff": -25,
-"pkt": "13:17"
+"n": 9,
+"tore": "496:528",
+"diff": -32,
+"pkt": "13:19"
 },
 {
 "p": 11,
@@ -451,17 +451,6 @@
 },
 {
 "p": 12,
-"t": "TV Hüttenberg",
-"sp": 16,
-"s": 5,
-"u": 1,
-"n": 10,
-"tore": "499:502",
-"diff": -3,
-"pkt": "11:21"
-},
-{
-"p": 13,
 "t": "TV Emsdetten",
 "sp": 16,
 "s": 5,
@@ -472,7 +461,40 @@
 "pkt": "11:21"
 },
 {
+"p": 13,
+"t": "TV Hüttenberg",
+"sp": 16,
+"s": 5,
+"u": 1,
+"n": 10,
+"tore": "499:502",
+"diff": -3,
+"pkt": "11:21"
+},
+{
 "p": 14,
+"t": "TV Großwallstadt",
+"sp": 16,
+"s": 4,
+"u": 2,
+"n": 10,
+"tore": "462:492",
+"diff": -30,
+"pkt": "10:22"
+},
+{
+"p": 15,
+"t": "HSC 2000 Coburg",
+"sp": 16,
+"s": 3,
+"u": 4,
+"n": 9,
+"tore": "436:486",
+"diff": -50,
+"pkt": "10:22"
+},
+{
+"p": 16,
 "t": "TuS Ferndorf",
 "sp": 16,
 "s": 5,
@@ -481,28 +503,6 @@
 "tore": "442:477",
 "diff": -35,
 "pkt": "10:22"
-},
-{
-"p": 15,
-"t": "TV Großwallstadt",
-"sp": 15,
-"s": 4,
-"u": 1,
-"n": 10,
-"tore": "433:463",
-"diff": -30,
-"pkt": "9:21"
-},
-{
-"p": 16,
-"t": "HSC 2000 Coburg",
-"sp": 15,
-"s": 2,
-"u": 4,
-"n": 9,
-"tore": "407:464",
-"diff": -57,
-"pkt": "8:22"
 },
 {
 "p": 17,
@@ -529,120 +529,120 @@
 ],
 "quelle": "https://www.kicker.de/2-handball-bundesliga/tabelle",
 "ergebnisse": {
-"spieltag": 15,
-"spiele": [
-{
-"d": "2026-12-10",
-"h": "Dessau-Roßlauer HV",
-"g": "ASV Hamm-Westfalen",
-"e": "33:28"
-},
-{
-"d": "2026-12-11",
-"h": "1. VfL Potsdam",
-"g": "TUSEM Essen",
-"e": "28:25"
-},
-{
-"d": "2026-12-11",
-"h": "HSC 2000 Coburg",
-"g": "Die Eulen Ludwigshafen",
-"e": "26:31"
-},
-{
-"d": "2026-12-11",
-"h": "TV Emsdetten",
-"g": "TuS N-Lübbecke",
-"e": "25:26"
-},
-{
-"d": "2026-12-12",
-"h": "VfL Eintracht Hagen",
-"g": "SC DHfK Leipzig",
-"e": "32:32"
-},
-{
-"d": "2026-12-12",
-"h": "VfL Lübeck-Schwartau",
-"g": "TSV GWD Minden",
-"e": "34:34"
-},
-{
-"d": "2026-12-12",
-"h": "TuS Ferndorf",
-"g": "TV Hüttenberg",
-"e": "28:31"
-},
-{
-"d": "2026-12-13",
-"h": "HSG Nordhorn-Lingen",
-"g": "TSV Bayer Dormagen",
-"e": "28:36"
-},
-{
-"d": "2026-12-13",
-"h": "TV Großwallstadt",
-"g": "HC Elbflorenz Dresden",
-"e": "27:36"
-}
-]
-},
-"naechste": {
 "spieltag": 16,
 "spiele": [
 {
 "d": "2026-12-19",
-"z": "16:00",
 "h": "SC DHfK Leipzig",
-"g": "1. VfL Potsdam"
+"g": "1. VfL Potsdam",
+"e": "37:27"
 },
 {
 "d": "2026-12-19",
-"z": "18:00",
-"h": "TuS N-Lübbecke",
-"g": "HSG Nordhorn-Lingen"
-},
-{
-"d": "2026-12-19",
-"z": "18:00",
-"h": "TUSEM Essen",
-"g": "VfL Lübeck-Schwartau"
-},
-{
-"d": "2026-12-19",
-"z": "18:00",
 "h": "TV Hüttenberg",
-"g": "VfL Eintracht Hagen"
+"g": "VfL Eintracht Hagen",
+"e": "28:29"
 },
 {
 "d": "2026-12-19",
-"z": "19:30",
+"h": "TuS N-Lübbecke",
+"g": "HSG Nordhorn-Lingen",
+"e": "30:25"
+},
+{
+"d": "2026-12-19",
+"h": "TUSEM Essen",
+"g": "VfL Lübeck-Schwartau",
+"e": "28:26"
+},
+{
+"d": "2026-12-19",
 "h": "ASV Hamm-Westfalen",
-"g": "TuS Ferndorf"
+"g": "TuS Ferndorf",
+"e": "26:35"
 },
 {
 "d": "2026-12-19",
-"z": "19:30",
 "h": "Die Eulen Ludwigshafen",
-"g": "TV Emsdetten"
+"g": "TV Emsdetten",
+"e": "32:35"
 },
 {
 "d": "2026-12-20",
-"z": "17:00",
-"h": "HSC 2000 Coburg",
-"g": "Dessau-Roßlauer HV"
-},
-{
-"d": "2026-12-20",
-"z": "17:00",
 "h": "HC Elbflorenz Dresden",
-"g": "TSV GWD Minden"
+"g": "TSV GWD Minden",
+"e": "29:26"
 },
 {
 "d": "2026-12-20",
-"z": "17:00",
 "h": "TSV Bayer Dormagen",
-"g": "TV Großwallstadt"
+"g": "TV Großwallstadt",
+"e": "29:29"
+},
+{
+"d": "2026-12-20",
+"h": "HSC 2000 Coburg",
+"g": "Dessau-Roßlauer HV",
+"e": "29:22"
+}
+]
+},
+"naechste": {
+"spieltag": 17,
+"spiele": [
+{
+"d": "2026-12-22",
+"z": "19:00",
+"h": "VfL Eintracht Hagen",
+"g": "Die Eulen Ludwigshafen"
+},
+{
+"d": "2026-12-22",
+"z": "19:30",
+"h": "TuS Ferndorf",
+"g": "TUSEM Essen"
+},
+{
+"d": "2026-12-22",
+"z": "20:00",
+"h": "1. VfL Potsdam",
+"g": "ASV Hamm-Westfalen"
+},
+{
+"d": "2026-12-23",
+"z": "19:00",
+"h": "Dessau-Roßlauer HV",
+"g": "TV Hüttenberg"
+},
+{
+"d": "2026-12-23",
+"z": "19:00",
+"h": "TV Emsdetten",
+"g": "HSC 2000 Coburg"
+},
+{
+"d": "2026-12-23",
+"z": "19:30",
+"h": "HSG Nordhorn-Lingen",
+"g": "SC DHfK Leipzig"
+},
+{
+"d": "2026-12-23",
+"z": "19:30",
+"h": "TV Großwallstadt",
+"g": "TuS N-Lübbecke"
+},
+{
+"d": "2026-12-23",
+"z": "20:00",
+"h": "TSV GWD Minden",
+"g": "TSV Bayer Dormagen"
+},
+{
+"d": "2026-12-23",
+"z": "20:00",
+"h": "VfL Lübeck-Schwartau",
+"g": "HC Elbflorenz Dresden"
 }
 ]
 }
@@ -660,6 +660,12 @@
 "z": "20:00",
 "h": "VfL Gummersbach",
 "g": "Füchse Berlin"
+},
+{
+"d": "2027-02-14",
+"z": "18:00",
+"h": "Füchse Berlin",
+"g": "SG Flensburg-Handewitt"
 }
 ],
 "hinweis": "Das Heimspiel gegen HBW Balingen-Weilstetten (6. Spieltag) wurde abgesagt und steht noch aus.",
@@ -707,19 +713,30 @@
 "match": "TV Großwallstadt",
 "naechste": [
 {
-"d": "2026-12-20",
-"z": "17:00",
-"h": "TSV Bayer Dormagen",
-"g": "TV Großwallstadt"
-},
-{
 "d": "2026-12-23",
 "z": "19:30",
 "h": "TV Großwallstadt",
 "g": "TuS N-Lübbecke"
+},
+{
+"d": "2027-02-05",
+"z": "18:00",
+"h": "TV Großwallstadt",
+"g": "TV Hüttenberg"
 }
 ],
 "berichte": [
+{
+"d": "2026-12-20",
+"h": "TSV Bayer Dormagen",
+"g": "TV Großwallstadt",
+"e": "29:29",
+"ht": "12:12",
+"titel": "Last-Second-Ausgleich kostet den Auswärtssieg",
+"text": "Vor 2.012 Zuschauern startete der TVG mit einer 4:0- und später 8:3-Führung, verlor den Vorsprung aber durch Zeitstrafen und Fehlwürfe bis zur 12:12-Pause. Nach dem Wechsel zog Dormagen bis auf 25:19 davon, ehe der TVG mit einer umgestellten Abwehr zurückkam, durch Joel Zimmer ausglich und eine Minute vor Schluss durch Connar Battermann mit 29:27 führte. Dormagen verkürzte jedoch und glich durch einen Gegenstoß von Felix Böckenholt Sekunden vor dem Ende aus; ein letzter direkter Freiwurf des TVG traf nur den Pfosten. Battermann war mit sieben Toren bester TVG-Werfer, bei Dormagen trafen Böckenholt (7) und Moritz Köster (6) am häufigsten, Torhüter Simonsen parierte zwölf Bälle.",
+"quelle": "tvgrosswallstadt.de / handballpapst.de",
+"url": "https://www.tvgrosswallstadt.de/spielbericht2627-s16/"
+},
 {
 "d": "2026-12-13",
 "h": "TV Großwallstadt",
@@ -741,17 +758,6 @@
 "text": "Ohne Joel Zimmer und Dmytro Redkyn geriet der TVG früh mit 1:5 in Rückstand. Connar Battermann brachte das Team mit vier schnellen Toren noch einmal heran, doch Essen setzte sich bis zur Pause ab. Nach dem Seitenwechsel kam der TVG bis auf drei Tore heran (20:17), ehe Essen davonzog. Battermann (7) und Axel Skaarnæs (6) waren die besten Werfer.",
 "quelle": "tvgrosswallstadt.de",
 "url": "https://www.tvgrosswallstadt.de/spielbericht2627-s14/"
-},
-{
-"d": "2026-11-29",
-"h": "TV Großwallstadt",
-"g": "TSV GWD Minden",
-"e": "27:29",
-"ht": "15:16",
-"titel": "Bitteres Ende vor 4.012 Zuschauern in Aschaffenburg",
-"text": "Im Heimspiel in der LINDE MH ARENA Aschaffenburg lag der TVG früh 3:7 zurück, kämpfte sich aber heran und führte in der 44. Minute durch Axel Skaarnæs sogar 23:22. Minden antwortete mit einem 3:0-Lauf; Redkyn verkürzte 43 Sekunden vor Schluss noch auf 27:28, ehe Morten Hempel Jensen zehn Sekunden vor dem Ende entschied. Redkyn (7) und Jannek Klein (5) trafen beim TVG am häufigsten.",
-"quelle": "tvgrosswallstadt.de",
-"url": "https://www.tvgrosswallstadt.de/spielbericht2627-s13/"
 }
 ]
 }
