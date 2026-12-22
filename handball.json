@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-20T23:32:31+01:00",
+"stand": "2026-12-22T23:30:55+01:00",
 "saison": "2026/27",
 "hbl1": {
 "name": "1. Handball-Bundesliga",
@@ -8,24 +8,24 @@
 {
 "p": 1,
 "t": "SC Magdeburg",
-"sp": 17,
-"s": 16,
+"sp": 18,
+"s": 17,
 "u": 0,
 "n": 1,
-"tore": "571:481",
-"diff": 90,
-"pkt": "32:2"
+"tore": "606:510",
+"diff": 96,
+"pkt": "34:2"
 },
 {
 "p": 2,
 "t": "THW Kiel",
-"sp": 17,
-"s": 14,
+"sp": 18,
+"s": 15,
 "u": 1,
 "n": 2,
-"tore": "528:459",
-"diff": 69,
-"pkt": "29:5"
+"tore": "571:482",
+"diff": 89,
+"pkt": "31:5"
 },
 {
 "p": 3,
@@ -40,24 +40,24 @@
 },
 {
 "p": 4,
-"t": "Füchse Berlin",
-"sp": 16,
+"t": "VfL Gummersbach",
+"sp": 18,
 "s": 13,
-"u": 0,
+"u": 2,
 "n": 3,
-"tore": "554:490",
-"diff": 64,
-"pkt": "26:6"
+"tore": "579:528",
+"diff": 51,
+"pkt": "28:8"
 },
 {
 "p": 5,
-"t": "VfL Gummersbach",
+"t": "Füchse Berlin",
 "sp": 17,
-"s": 12,
-"u": 2,
-"n": 3,
-"tore": "539:491",
-"diff": 48,
+"s": 13,
+"u": 0,
+"n": 4,
+"tore": "591:530",
+"diff": 61,
 "pkt": "26:8"
 },
 {
@@ -95,17 +95,28 @@
 },
 {
 "p": 9,
-"t": "HC Erlangen",
-"sp": 17,
+"t": "ThSV Eisenach",
+"sp": 18,
 "s": 7,
-"u": 1,
+"u": 2,
 "n": 9,
-"tore": "507:532",
-"diff": -25,
-"pkt": "15:19"
+"tore": "529:553",
+"diff": -24,
+"pkt": "16:20"
 },
 {
 "p": 10,
+"t": "HC Erlangen",
+"sp": 18,
+"s": 7,
+"u": 1,
+"n": 10,
+"tore": "536:567",
+"diff": -31,
+"pkt": "15:21"
+},
+{
+"p": 11,
 "t": "Rhein-Neckar Löwen",
 "sp": 17,
 "s": 6,
@@ -116,48 +127,37 @@
 "pkt": "14:20"
 },
 {
-"p": 11,
-"t": "ThSV Eisenach",
-"sp": 17,
-"s": 6,
-"u": 2,
-"n": 9,
-"tore": "492:520",
-"diff": -28,
-"pkt": "14:20"
-},
-{
 "p": 12,
 "t": "TSV Hannover-Burgdorf",
-"sp": 17,
+"sp": 18,
 "s": 5,
-"u": 3,
+"u": 4,
 "n": 9,
-"tore": "502:521",
+"tore": "527:546",
 "diff": -19,
-"pkt": "13:21"
+"pkt": "14:22"
 },
 {
 "p": 13,
 "t": "Frisch Auf Göppingen",
-"sp": 17,
+"sp": 18,
 "s": 6,
 "u": 0,
-"n": 11,
-"tore": "481:523",
-"diff": -42,
-"pkt": "12:22"
+"n": 12,
+"tore": "504:566",
+"diff": -62,
+"pkt": "12:24"
 },
 {
 "p": 14,
 "t": "HSG Wetzlar",
-"sp": 17,
+"sp": 18,
 "s": 4,
 "u": 2,
-"n": 11,
-"tore": "508:543",
-"diff": -35,
-"pkt": "10:24"
+"n": 12,
+"tore": "541:580",
+"diff": -39,
+"pkt": "10:26"
 },
 {
 "p": 15,
@@ -184,13 +184,13 @@
 {
 "p": 17,
 "t": "Handball Club Hamburg",
-"sp": 17,
+"sp": 18,
 "s": 3,
-"u": 1,
+"u": 2,
 "n": 13,
-"tore": "493:531",
+"tore": "518:556",
 "diff": -38,
-"pkt": "7:27"
+"pkt": "8:28"
 },
 {
 "p": 18,
@@ -204,7 +204,7 @@
 "pkt": "5:29"
 }
 ],
-"quelle": "https://www.kicker.de/handball-bundesliga/tabelle",
+"quelle": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/tabelle",
 "ergebnisse": {
 "spieltag": 17,
 "spiele": [
@@ -352,6 +352,17 @@
 },
 {
 "p": 3,
+"t": "VfL Eintracht Hagen",
+"sp": 17,
+"s": 12,
+"u": 1,
+"n": 4,
+"tore": "538:478",
+"diff": 60,
+"pkt": "25:9"
+},
+{
+"p": 4,
 "t": "VfL Lübeck-Schwartau",
 "sp": 16,
 "s": 11,
@@ -359,17 +370,6 @@
 "n": 4,
 "tore": "509:460",
 "diff": 49,
-"pkt": "23:9"
-},
-{
-"p": 4,
-"t": "VfL Eintracht Hagen",
-"sp": 16,
-"s": 11,
-"u": 1,
-"n": 4,
-"tore": "506:452",
-"diff": 54,
 "pkt": "23:9"
 },
 {
@@ -386,27 +386,16 @@
 {
 "p": 6,
 "t": "1. VfL Potsdam",
-"sp": 16,
+"sp": 17,
 "s": 10,
-"u": 1,
+"u": 2,
 "n": 5,
-"tore": "463:455",
+"tore": "492:484",
 "diff": 8,
-"pkt": "21:11"
+"pkt": "22:12"
 },
 {
 "p": 7,
-"t": "TuS N-Lübbecke",
-"sp": 16,
-"s": 8,
-"u": 3,
-"n": 5,
-"tore": "434:445",
-"diff": -11,
-"pkt": "19:13"
-},
-{
-"p": 8,
 "t": "TSV Bayer Dormagen",
 "sp": 16,
 "s": 9,
@@ -417,7 +406,29 @@
 "pkt": "19:13"
 },
 {
+"p": 8,
+"t": "TuS N-Lübbecke",
+"sp": 16,
+"s": 8,
+"u": 3,
+"n": 5,
+"tore": "434:445",
+"diff": -11,
+"pkt": "19:13"
+},
+{
 "p": 9,
+"t": "TUSEM Essen",
+"sp": 17,
+"s": 7,
+"u": 1,
+"n": 9,
+"tore": "513:525",
+"diff": -12,
+"pkt": "15:19"
+},
+{
+"p": 10,
 "t": "HSG Nordhorn-Lingen",
 "sp": 16,
 "s": 6,
@@ -428,7 +439,7 @@
 "pkt": "14:18"
 },
 {
-"p": 10,
+"p": 11,
 "t": "Dessau-Roßlauer HV",
 "sp": 16,
 "s": 6,
@@ -439,29 +450,7 @@
 "pkt": "13:19"
 },
 {
-"p": 11,
-"t": "TUSEM Essen",
-"sp": 16,
-"s": 6,
-"u": 1,
-"n": 9,
-"tore": "481:494",
-"diff": -13,
-"pkt": "13:19"
-},
-{
 "p": 12,
-"t": "TV Emsdetten",
-"sp": 16,
-"s": 5,
-"u": 1,
-"n": 10,
-"tore": "481:493",
-"diff": -12,
-"pkt": "11:21"
-},
-{
-"p": 13,
 "t": "TV Hüttenberg",
 "sp": 16,
 "s": 5,
@@ -469,6 +458,17 @@
 "n": 10,
 "tore": "499:502",
 "diff": -3,
+"pkt": "11:21"
+},
+{
+"p": 13,
+"t": "TV Emsdetten",
+"sp": 16,
+"s": 5,
+"u": 1,
+"n": 10,
+"tore": "481:493",
+"diff": -12,
 "pkt": "11:21"
 },
 {
@@ -496,35 +496,35 @@
 {
 "p": 16,
 "t": "TuS Ferndorf",
-"sp": 16,
+"sp": 17,
 "s": 5,
 "u": 0,
-"n": 11,
-"tore": "442:477",
-"diff": -35,
-"pkt": "10:22"
+"n": 12,
+"tore": "473:509",
+"diff": -36,
+"pkt": "10:24"
 },
 {
 "p": 17,
 "t": "Die Eulen Ludwigshafen",
-"sp": 16,
+"sp": 17,
 "s": 4,
 "u": 0,
-"n": 12,
-"tore": "422:483",
-"diff": -61,
-"pkt": "8:24"
+"n": 13,
+"tore": "448:515",
+"diff": -67,
+"pkt": "8:26"
 },
 {
 "p": 18,
 "t": "ASV Hamm-Westfalen",
-"sp": 16,
+"sp": 17,
 "s": 3,
-"u": 0,
+"u": 1,
 "n": 13,
-"tore": "446:525",
+"tore": "475:554",
 "diff": -79,
-"pkt": "6:26"
+"pkt": "7:27"
 }
 ],
 "quelle": "https://www.kicker.de/2-handball-bundesliga/tabelle",
@@ -656,20 +656,30 @@
 "match": "Füchse Berlin",
 "naechste": [
 {
-"d": "2026-12-22",
-"z": "20:00",
-"h": "VfL Gummersbach",
-"g": "Füchse Berlin"
-},
-{
 "d": "2027-02-14",
 "z": "18:00",
 "h": "Füchse Berlin",
 "g": "SG Flensburg-Handewitt"
+},
+{
+"d": "2027-02-20",
+"z": "19:00",
+"h": "Handball Club Hamburg",
+"g": "Füchse Berlin"
 }
 ],
 "hinweis": "Das Heimspiel gegen HBW Balingen-Weilstetten (6. Spieltag) wurde abgesagt und steht noch aus.",
 "berichte": [
+{
+"d": "2026-12-22",
+"h": "VfL Gummersbach",
+"g": "Füchse Berlin",
+"e": "40:37",
+"titel": "Topspiel in Köln geht an Gummersbach",
+"text": "Vor 19.750 Zuschauern in der ausverkauften Lanxess-Arena erwischte Gummersbach den besseren Start und ging trotz einer Roten Karte gegen Milos Vujovic mit einer Führung in die Pause. Nach dem Wechsel kämpften sich die Füchse mit dem eingewechselten Lasse Ludwig bis auf 25:26 heran, doch die Gastgeber hielten sie stets auf Distanz und entschieden die Schlussphase mit einem Treffer ins leere Tor zum 38:34 und Paraden von Bertram Obling (11) für sich. Mathias Gidsel (10) und Grøndahl (9) trafen für Berlin am häufigsten, bei Gummersbach war Julian Schluroff mit zehn Toren bester Werfer; für den VfL war es der zehnte Sieg in Folge.",
+"quelle": "handball-world.news",
+"url": "https://www.handball-world.news/spiel/gummersbach-gegen-berlin-2026-handball-bundesliga-5213906/bericht"
+},
 {
 "d": "2026-12-19",
 "h": "Rhein-Neckar Löwen",
@@ -691,17 +701,6 @@
 "text": "Vor 8.630 Zuschauern in der Max-Schmeling-Halle lagen die Füchse schon zur Pause mit acht Toren vorn. Mathias Gidsel traf 16-mal, davon alle neun Würfe in der ersten Hälfte; Grøndahl kam auf sieben Tore. Hamburg reiste mit doppelt so langer Anfahrt und mehreren Kranken an, verkürzte nach der Pause etwas, kam aber nie mehr heran. Fabian Wiede stellte dabei einen Vereinsrekord auf.",
 "quelle": "handball-world.news",
 "url": "https://www.handball-world.news/spiel/berlin-gegen-hc-hamburg-2026-handball-bundesliga-5213883/bericht"
-},
-{
-"d": "2026-12-05",
-"h": "HC Erlangen",
-"g": "Füchse Berlin",
-"e": "29:41",
-"ht": "17:19",
-"titel": "Sechser-Serie nach der Pause entscheidet in Nürnberg",
-"text": "Nach engem erster Halbzeit zogen die Füchse mit sechs Toren in Folge von 21:19 auf 27:19 davon und gewannen den zweiten Durchgang 22:12. Gidsel (14), Freihöfer (8) und Langhoff (7) trafen am häufigsten. Torhüter Lasse Ludwig feierte sein 100. Erstligaspiel mit 16 Paraden.",
-"quelle": "handball-world.news",
-"url": "https://www.handball-world.news/spiel/hc-erlangen-gegen-fuechse-berlin-5213878/bericht"
 }
 ]
 },
