@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-22T23:30:55+01:00",
+"stand": "2026-12-23T23:31:13+01:00",
 "saison": "2026/27",
 "hbl1": {
 "name": "1. Handball-Bundesliga",
@@ -712,19 +712,30 @@
 "match": "TV Großwallstadt",
 "naechste": [
 {
-"d": "2026-12-23",
-"z": "19:30",
-"h": "TV Großwallstadt",
-"g": "TuS N-Lübbecke"
-},
-{
 "d": "2027-02-05",
 "z": "18:00",
 "h": "TV Großwallstadt",
 "g": "TV Hüttenberg"
+},
+{
+"d": "2027-02-21",
+"z": "17:00",
+"h": "TV Großwallstadt",
+"g": "Die Eulen Ludwigshafen"
 }
 ],
 "berichte": [
+{
+"d": "2026-12-23",
+"h": "TV Großwallstadt",
+"g": "TuS N-Lübbecke",
+"e": "38:27",
+"ht": "18:13",
+"titel": "Deutlicher Heimsieg zum Jahresabschluss",
+"text": "Vor 2.171 Zuschauern in der Untermainhalle nutzte der TVG eine frühe Zeitstrafe gegen Lübbecke und setzte sich nach dem 4:4 vor allem über seine Außenspieler ab, sodass zur Pause eine 18:13-Führung stand. Nach dem Wechsel verkürzten die Gäste noch einmal auf drei Tore (18:15), doch weitere Zeitstrafen und technische Fehler der Ostwestfalen ließen den Vorsprung bis zum Schluss auf elf Treffer anwachsen. Im TVG-Tor zeigte Žiga Urbič eine starke Leistung, bei Lübbecke waren Pabst (6) und Eisele (5) die besten Werfer.",
+"quelle": "tus-n-luebbecke.de",
+"url": "https://tus-n-luebbecke.de/tus-n-luebbecke-unterliegt-in-grosswallstadt-deutlich-2738-niederlage-zum-jahresabschluss/"
+},
 {
 "d": "2026-12-20",
 "h": "TSV Bayer Dormagen",
@@ -746,17 +757,6 @@
 "text": "Vor 1.548 Zuschauern in der Untermainhalle führte der TVG zur Pause 15:13 und kurz danach sogar 16:13. Nach einem 3:0-Lauf ging Dresden in der 36. Minute erstmals in Führung; mit 17 technischen Fehlern verlor der TVG danach den Faden. Bester Werfer war Patrick Gempp (7), bei Dresden traf Timo Löser zehnmal.",
 "quelle": "tvgrosswallstadt.de / sportschau.de",
 "url": "https://www.tvgrosswallstadt.de/spielbericht2627-s15/"
-},
-{
-"d": "2026-12-06",
-"h": "TUSEM Essen",
-"g": "TV Großwallstadt",
-"e": "35:28",
-"ht": "17:12",
-"titel": "Klare Niederlage in Essen",
-"text": "Ohne Joel Zimmer und Dmytro Redkyn geriet der TVG früh mit 1:5 in Rückstand. Connar Battermann brachte das Team mit vier schnellen Toren noch einmal heran, doch Essen setzte sich bis zur Pause ab. Nach dem Seitenwechsel kam der TVG bis auf drei Tore heran (20:17), ehe Essen davonzog. Battermann (7) und Axel Skaarnæs (6) waren die besten Werfer.",
-"quelle": "tvgrosswallstadt.de",
-"url": "https://www.tvgrosswallstadt.de/spielbericht2627-s14/"
 }
 ]
 }
